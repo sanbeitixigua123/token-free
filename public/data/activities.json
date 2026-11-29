@@ -1,5 +1,65 @@
 [
   {
+    "id": 12,
+    "fingerprint": "2233ef6d5c326632f282fd95ff7bfc41",
+    "provider": {
+      "slug": "alibaba-qwen",
+      "name": "阿里通义千问",
+      "nameEn": "Alibaba Qwen",
+      "country": "CN",
+      "website": "https://tongyi.aliyun.com",
+      "color": "#615CED",
+      "cnAccessible": true
+    },
+    "title": "白嫖7000万Tokens!阿里云百炼新用户专享，零成本玩转通义千问等70+大模型-阿里云开发者社区",
+    "hook": null,
+    "howToClaim": null,
+    "caveat": null,
+    "feedback": {
+      "useful": 0,
+      "dead": 0
+    },
+    "summary": null,
+    "category": "trial",
+    "categoryLabel": "免费试用",
+    "benefit": {
+      "kind": "token",
+      "amount": 70000000,
+      "unit": "token",
+      "unitLabel": "tokens",
+      "text": "7000万Token",
+      "display": "7000 万 tokens"
+    },
+    "audience": [
+      "new_user"
+    ],
+    "audienceLabels": [
+      "新用户"
+    ],
+    "audienceNote": "新用户",
+    "region": "CN",
+    "requiresCard": false,
+    "requiresVerification": null,
+    "startDate": null,
+    "endDate": null,
+    "isRecurring": null,
+    "claimUrl": "https://developer.aliyun.com/article/1728120",
+    "sourceUrl": null,
+    "sourceExcerpt": null,
+    "confidence": 0.95,
+    "reviewStatus": "auto_ok",
+    "status": "active",
+    "statusLabel": "NEW",
+    "daysLeft": null,
+    "endingSoon": false,
+    "isNew": true,
+    "createdAt": "2026-11-29 10:00:39",
+    "updatedAt": "2026-11-29 10:00:39",
+    "lastVerifiedAt": "2026-11-29 10:00:39",
+    "model": null,
+    "endpoint": null
+  },
+  {
     "id": 8,
     "fingerprint": "c3fc97007520676741c2d3b2e56e2c9f",
     "provider": {
@@ -53,14 +113,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-11-28 09:58:36",
-    "updatedAt": "2026-11-28 09:58:36",
-    "lastVerifiedAt": "2026-11-28 09:58:36",
+    "createdAt": "2026-11-29 10:00:39",
+    "updatedAt": "2026-11-29 10:00:39",
+    "lastVerifiedAt": "2026-11-29 10:00:39",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 4,
+    "id": 5,
     "fingerprint": "6d533ee880afafd9ca9dafed4d99eed5",
     "provider": {
       "slug": "zhipu",
@@ -115,9 +175,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-11-28 09:58:36",
-    "updatedAt": "2026-11-28 09:58:36",
-    "lastVerifiedAt": "2026-11-28 09:58:36",
+    "createdAt": "2026-11-29 10:00:39",
+    "updatedAt": "2026-11-29 10:00:39",
+    "lastVerifiedAt": "2026-11-29 10:00:39",
     "model": {
       "slug": "cogvideox-5",
       "name": "CogVideoX 5",
@@ -145,7 +205,7 @@
     }
   },
   {
-    "id": 1,
+    "id": 2,
     "fingerprint": "df9da6d5f9c9679259322c71905fc4a4",
     "provider": {
       "slug": "zhipu",
@@ -200,9 +260,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-11-28 09:58:36",
-    "updatedAt": "2026-11-28 09:58:36",
-    "lastVerifiedAt": "2026-11-28 17:58:48",
+    "createdAt": "2026-11-29 10:00:39",
+    "updatedAt": "2026-11-29 10:00:39",
+    "lastVerifiedAt": "2026-11-29 18:00:54",
     "model": {
       "slug": "glm-5-3-flash",
       "name": "GLM-5.3-Flash",
@@ -231,7 +291,7 @@
     }
   },
   {
-    "id": 23,
+    "id": 25,
     "fingerprint": "9d020a9f934ba9b7774f84dbe6eb9cd2",
     "provider": {
       "slug": "baidu-ernie",
@@ -286,14 +346,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-11-28 09:58:36",
-    "updatedAt": "2026-11-28 09:58:36",
-    "lastVerifiedAt": "2026-11-28 09:58:36",
+    "createdAt": "2026-11-29 10:00:39",
+    "updatedAt": "2026-11-29 10:00:39",
+    "lastVerifiedAt": "2026-11-29 10:00:39",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 9,
+    "id": 10,
     "fingerprint": "3d3f05c87c03e16403ed70f2ea901bc6",
     "provider": {
       "slug": "alibaba-qwen",
@@ -339,9 +399,69 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-11-28 09:58:36",
-    "updatedAt": "2026-11-28 09:58:36",
-    "lastVerifiedAt": "2026-11-28 09:58:36",
+    "createdAt": "2026-11-29 10:00:39",
+    "updatedAt": "2026-11-29 10:00:39",
+    "lastVerifiedAt": "2026-11-29 10:00:39",
+    "model": null,
+    "endpoint": null
+  },
+  {
+    "id": 9,
+    "fingerprint": "f40efe49242b1223e0e7d19b2aad69b7",
+    "provider": {
+      "slug": "deepseek",
+      "name": "DeepSeek",
+      "nameEn": "DeepSeek",
+      "country": "CN",
+      "website": "https://www.deepseek.com",
+      "color": "#4D6BFE",
+      "cnAccessible": true
+    },
+    "title": "登录就送6块钱：DeepSeek Harness这笔赠金怎么领、怎么花DeepSeek Harness 登录即送6元体验 - 掘金",
+    "hook": null,
+    "howToClaim": null,
+    "caveat": null,
+    "feedback": {
+      "useful": 0,
+      "dead": 0
+    },
+    "summary": null,
+    "category": "trial",
+    "categoryLabel": "免费试用",
+    "benefit": {
+      "kind": "credit_cny",
+      "amount": 6,
+      "unit": "CNY",
+      "unitLabel": "元",
+      "text": "6块钱",
+      "display": "¥6"
+    },
+    "audience": [
+      "new_user"
+    ],
+    "audienceLabels": [
+      "新用户"
+    ],
+    "audienceNote": "新用户",
+    "region": "CN",
+    "requiresCard": false,
+    "requiresVerification": null,
+    "startDate": null,
+    "endDate": null,
+    "isRecurring": null,
+    "claimUrl": "https://juejin.cn/post/7699072089818939402",
+    "sourceUrl": null,
+    "sourceExcerpt": null,
+    "confidence": 0.89,
+    "reviewStatus": "auto_ok",
+    "status": "active",
+    "statusLabel": "NEW",
+    "daysLeft": null,
+    "endingSoon": false,
+    "isNew": true,
+    "createdAt": "2026-11-29 10:00:39",
+    "updatedAt": "2026-11-29 10:00:39",
+    "lastVerifiedAt": "2026-11-29 18:01:04",
     "model": null,
     "endpoint": null
   },
@@ -399,14 +519,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-11-28 09:58:36",
-    "updatedAt": "2026-11-28 09:58:36",
-    "lastVerifiedAt": "2026-11-28 09:58:36",
+    "createdAt": "2026-11-29 10:00:39",
+    "updatedAt": "2026-11-29 10:00:39",
+    "lastVerifiedAt": "2026-11-29 10:00:39",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 5,
+    "id": 1,
     "fingerprint": "cf3aa8a5f70d3b585dfee5b74af5ecde",
     "provider": {
       "slug": "zhipu",
@@ -459,9 +579,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-11-28 09:58:36",
-    "updatedAt": "2026-11-28 09:58:36",
-    "lastVerifiedAt": "2026-11-28 17:58:57",
+    "createdAt": "2026-11-29 10:00:39",
+    "updatedAt": "2026-11-29 10:00:39",
+    "lastVerifiedAt": "2026-11-29 18:00:39",
     "model": {
       "slug": "glm-5-3-flash",
       "name": "GLM-5.3-Flash",
@@ -490,7 +610,7 @@
     }
   },
   {
-    "id": 22,
+    "id": 24,
     "fingerprint": "b50602368423573b5e434e125089bfeb",
     "provider": {
       "slug": "minimax",
@@ -543,14 +663,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-11-28 09:58:36",
-    "updatedAt": "2026-11-28 09:58:36",
-    "lastVerifiedAt": "2026-11-28 09:58:36",
+    "createdAt": "2026-11-29 10:00:39",
+    "updatedAt": "2026-11-29 10:00:39",
+    "lastVerifiedAt": "2026-11-29 10:00:39",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 32,
+    "id": 34,
     "fingerprint": "81e1489a01cb9b1cd4e93df16dc89c7e",
     "provider": {
       "slug": "deepgram",
@@ -603,14 +723,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-11-28 09:58:36",
-    "updatedAt": "2026-11-28 09:58:36",
-    "lastVerifiedAt": "2026-11-28 09:58:36",
+    "createdAt": "2026-11-29 10:00:39",
+    "updatedAt": "2026-11-29 10:00:39",
+    "lastVerifiedAt": "2026-11-29 10:00:39",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 21,
+    "id": 23,
     "fingerprint": "7c414ceb962a393efbd2d307408d055c",
     "provider": {
       "slug": "minimax",
@@ -663,14 +783,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-11-28 09:58:36",
-    "updatedAt": "2026-11-28 09:58:36",
-    "lastVerifiedAt": "2026-11-28 09:58:36",
+    "createdAt": "2026-11-29 10:00:39",
+    "updatedAt": "2026-11-29 10:00:39",
+    "lastVerifiedAt": "2026-11-29 10:00:39",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 18,
+    "id": 20,
     "fingerprint": "de9e5266ebe169d92b10c6a1f299d7d7",
     "provider": {
       "slug": "vercel-ai-gateway",
@@ -723,9 +843,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-11-28 09:58:36",
-    "updatedAt": "2026-11-28 09:58:36",
-    "lastVerifiedAt": "2026-11-28 09:58:36",
+    "createdAt": "2026-11-29 10:00:39",
+    "updatedAt": "2026-11-29 10:00:39",
+    "lastVerifiedAt": "2026-11-29 10:00:39",
     "model": {
       "slug": "claude-sonnet-5",
       "name": "Claude Sonnet 5",
@@ -754,7 +874,7 @@
     }
   },
   {
-    "id": 15,
+    "id": 17,
     "fingerprint": "8f7462b1b0f1162bfc9cbfa62ccfde42",
     "provider": {
       "slug": "volcengine-ark",
@@ -807,14 +927,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-11-28 09:58:36",
-    "updatedAt": "2026-11-28 09:58:36",
-    "lastVerifiedAt": "2026-11-28 09:58:36",
+    "createdAt": "2026-11-29 10:00:39",
+    "updatedAt": "2026-11-29 10:00:39",
+    "lastVerifiedAt": "2026-11-29 10:00:39",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 24,
+    "id": 26,
     "fingerprint": "7c38800a05076daf7fb454f64069193f",
     "provider": {
       "slug": "tencent-hunyuan",
@@ -867,9 +987,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-11-28 09:58:36",
-    "updatedAt": "2026-11-28 09:58:36",
-    "lastVerifiedAt": "2026-11-28 09:58:36",
+    "createdAt": "2026-11-29 10:00:39",
+    "updatedAt": "2026-11-29 10:00:39",
+    "lastVerifiedAt": "2026-11-29 10:00:39",
     "model": null,
     "endpoint": null
   },
@@ -924,12 +1044,12 @@
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -56,
+    "daysLeft": -57,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-11-28 09:58:36",
-    "updatedAt": "2026-11-28 09:58:36",
-    "lastVerifiedAt": "2026-11-28 09:58:36",
+    "createdAt": "2026-11-29 10:00:39",
+    "updatedAt": "2026-11-29 10:00:39",
+    "lastVerifiedAt": "2026-11-29 10:00:39",
     "model": null,
     "endpoint": null
   }

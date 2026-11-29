@@ -10,8 +10,8 @@
     "color": "#4D6BFE",
     "cnAccessible": true,
     "tier": 1,
-    "activityCount": 3,
-    "activeCount": 2
+    "activityCount": 4,
+    "activeCount": 3
   },
   {
     "slug": "zhipu",
@@ -26,6 +26,20 @@
     "tier": 1,
     "activityCount": 3,
     "activeCount": 3
+  },
+  {
+    "slug": "alibaba-qwen",
+    "name": "阿里通义千问",
+    "nameEn": "Alibaba Qwen",
+    "country": "CN",
+    "website": "https://tongyi.aliyun.com",
+    "pricingUrl": "https://help.aliyun.com/zh/model-studio/models",
+    "announcementUrl": null,
+    "color": "#615CED",
+    "cnAccessible": true,
+    "tier": 1,
+    "activityCount": 2,
+    "activeCount": 2
   },
   {
     "slug": "vercel-ai-gateway",
@@ -50,20 +64,6 @@
     "pricingUrl": "https://www.volcengine.com/docs/82379/1099320",
     "announcementUrl": "https://www.volcengine.com/docs/82379/1099320",
     "color": "#1664FF",
-    "cnAccessible": true,
-    "tier": 1,
-    "activityCount": 1,
-    "activeCount": 1
-  },
-  {
-    "slug": "alibaba-qwen",
-    "name": "阿里通义千问",
-    "nameEn": "Alibaba Qwen",
-    "country": "CN",
-    "website": "https://tongyi.aliyun.com",
-    "pricingUrl": "https://help.aliyun.com/zh/model-studio/models",
-    "announcementUrl": null,
-    "color": "#615CED",
     "cnAccessible": true,
     "tier": 1,
     "activityCount": 1,
