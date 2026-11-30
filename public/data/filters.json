@@ -3,12 +3,12 @@
     {
       "value": "free_credit",
       "label": "免费额度",
-      "count": 11
+      "count": 12
     },
     {
       "value": "trial",
       "label": "免费试用",
-      "count": 4
+      "count": 3
     },
     {
       "value": "student",
@@ -47,12 +47,12 @@
     {
       "value": "active",
       "label": "进行中",
-      "count": 15
+      "count": 14
     },
     {
       "value": "ended",
       "label": "已结束",
-      "count": 1
+      "count": 2
     }
   ],
   "regions": [
@@ -76,7 +76,7 @@
     {
       "value": "zhipu",
       "label": "智谱 AI",
-      "count": 3
+      "count": 4
     },
     {
       "value": "alibaba-qwen",
@@ -86,11 +86,6 @@
     {
       "value": "vercel-ai-gateway",
       "label": "Vercel AI Gateway",
-      "count": 1
-    },
-    {
-      "value": "volcengine-ark",
-      "label": "火山引擎方舟",
       "count": 1
     },
     {
@@ -118,12 +113,12 @@
     {
       "value": "text-generation",
       "label": "文本生成",
-      "count": 3
+      "count": 4
     },
     {
       "value": "code-generation",
       "label": "代码生成",
-      "count": 3
+      "count": 4
     },
     {
       "value": "video-generation",
