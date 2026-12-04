@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-12-04T08:01:05.940Z",
+  "generatedAt": "2026-12-04T20:57:43.690Z",
   "meta": {
     "total": 134,
-    "online": 61,
+    "online": 62,
     "offline": 6,
     "recommended": 0,
     "sources": [
@@ -10,7 +10,7 @@
         "repo": "panxunying/ai-coding-welfare",
         "ok": true,
         "sites": 23,
-        "live": 11
+        "live": 12
       },
       {
         "repo": "wynx1123/ai-welfare-hub",
@@ -629,8 +629,8 @@
       ],
       "caveats": "新人福利和签到门槛按 2026-11-09 的规则更新；模型和倍率来源于运营方提交的 Issue #46：https://github.com/panxunying/ai-coding-welfar…",
       "online": true,
-      "latencyMs": 2718,
-      "checkedAt": "2026-12-04T07:57:20.591Z",
+      "latencyMs": 2529,
+      "checkedAt": "2026-12-04T20:53:00.035Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -784,8 +784,8 @@
       ],
       "caveats": null,
       "online": true,
-      "latencyMs": 936,
-      "checkedAt": "2026-12-04T07:57:18.639Z",
+      "latencyMs": 723,
+      "checkedAt": "2026-12-04T20:52:58.077Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -917,8 +917,8 @@
       ],
       "caveats": "官方定位是公益站，不承诺 SLA、不支持充值；上游波动时可能临时停用某些模型",
       "online": true,
-      "latencyMs": 257,
-      "checkedAt": "2026-12-04T07:57:24.282Z",
+      "latencyMs": 307,
+      "checkedAt": "2026-12-04T20:53:04.196Z",
       "models": [
         "claude-opus-4-8",
         "claude-opus-5",
@@ -965,8 +965,8 @@
       ],
       "caveats": "整站挂着 JS 人机挑战，连 robots.txt 与注册页都返回挑战页，本页的自动探测读不到它的 /api/status——所以上面「实时数据」一栏除了接口延迟基本是空的，站名、面板版本、模型数都…",
       "online": true,
-      "latencyMs": 142,
-      "checkedAt": "2026-12-04T07:57:24.302Z",
+      "latencyMs": 207,
+      "checkedAt": "2026-12-04T20:53:04.785Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -1234,8 +1234,8 @@
       ],
       "caveats": null,
       "online": true,
-      "latencyMs": 2704,
-      "checkedAt": "2026-12-04T07:57:20.419Z",
+      "latencyMs": 2555,
+      "checkedAt": "2026-12-04T20:52:59.923Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -1273,8 +1273,8 @@
       ],
       "caveats": null,
       "online": true,
-      "latencyMs": 2403,
-      "checkedAt": "2026-12-04T07:57:20.115Z",
+      "latencyMs": 2516,
+      "checkedAt": "2026-12-04T20:52:59.881Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -1408,8 +1408,8 @@
       ],
       "caveats": "站内的「刀」不是美元：面板公开的 price = 0.02 就是充值比例，1 元 = 50 站内刀（公告里说平时恢复 1:25），而本页其它站是 ¥7.3 ≈ $1。所以 300 站内刀对应的充值面…",
       "online": true,
-      "latencyMs": 1661,
-      "checkedAt": "2026-12-04T07:57:19.473Z",
+      "latencyMs": 1741,
+      "checkedAt": "2026-12-04T20:52:59.275Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -1568,8 +1568,8 @@
       ],
       "caveats": null,
       "online": true,
-      "latencyMs": 1502,
-      "checkedAt": "2026-12-04T07:57:19.225Z",
+      "latencyMs": 2196,
+      "checkedAt": "2026-12-04T20:52:59.721Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -1945,8 +1945,8 @@
       ],
       "caveats": "额度是站内积分，站方没有公开积分与美元的换算，本页按积分原样显示，不折算美元、也不并入跨站的美元合计",
       "online": true,
-      "latencyMs": 2786,
-      "checkedAt": "2026-12-04T07:57:20.499Z",
+      "latencyMs": 3058,
+      "checkedAt": "2026-12-04T20:53:00.425Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -1956,6 +1956,41 @@
       "sources": [
         "panxunying/ai-coding-welfare",
         "wynx1123/ai-welfare-hub"
+      ]
+    },
+    {
+      "id": "mirasim",
+      "name": "Mirasim",
+      "subtitle": "邀请好友最高累计 300 额度（1 额度 = $1），按 GPT-6.2 限时 10 倍 token 约合 $3000 GPT 用量 · 新人从本页链接注册最多领 15 额度",
+      "homeUrl": "https://mirasim.ai",
+      "signupUrl": "https://mirasim.ai/r/a-yajgc4p8",
+      "docsUrl": "https://mirasim.ai/docs/zh/quickstart",
+      "recommended": false,
+      "bonus": "注册送 $5 · 邀请得 $10",
+      "tags": [
+        "邀请最高 300 额度",
+        "新人 15 额度",
+        "GPT-6.2 限时 10 倍 token",
+        "多智能体",
+        "Claude Code",
+        "Codex"
+      ],
+      "highlights": [
+        "邀请好友阶梯奖励最高累计 300 额度（1 额度 = $1）：成功邀请 1 / 3 / 5 / 10 / 20 / 50 人，累计分别到 5 / 15 / 25 / 50 / 110 / 300 额度，自动充入个人额度",
+        "额度通用所有模型：官网定价页标注 GPT-6.2 Astra / Sol 限时 10 倍 token（与 Cursor、OpenCode 同价位对比），按此折算 300 额度约合 $3000 的 GPT 用量；Claude Opus / Sonnet / Haiku 5.5 为 2 倍"
+      ],
+      "caveats": "300 额度是邀请人按成功邀请人数阶梯累计的上限，不是注册即送；从本页链接注册的新人最多拿 15 额度",
+      "online": true,
+      "latencyMs": 894,
+      "checkedAt": "2026-12-04T20:52:58.252Z",
+      "models": null,
+      "modelsCount": 0,
+      "modelsNote": "模型列表需登录后查看",
+      "announcement": null,
+      "mirror": null,
+      "source": "panxunying/ai-coding-welfare",
+      "sources": [
+        "panxunying/ai-coding-welfare"
       ]
     },
     {
@@ -2100,8 +2135,8 @@
       ],
       "caveats": null,
       "online": true,
-      "latencyMs": 1620,
-      "checkedAt": "2026-12-04T07:57:19.405Z",
+      "latencyMs": 2140,
+      "checkedAt": "2026-12-04T20:52:59.639Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -2137,8 +2172,8 @@
       ],
       "caveats": "首日 $20 与每日签到按维护者提供的信息登记；签到金额未提供，未计入首日合计",
       "online": true,
-      "latencyMs": 1626,
-      "checkedAt": "2026-12-04T07:57:19.337Z",
+      "latencyMs": 2086,
+      "checkedAt": "2026-12-04T20:52:59.450Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -4122,41 +4157,6 @@
       "source": "1sh1ro/ai-api-zhongzhuan",
       "sources": [
         "1sh1ro/ai-api-zhongzhuan"
-      ]
-    },
-    {
-      "id": "mirasim",
-      "name": "Mirasim",
-      "subtitle": "Go套餐 $1/月 · 每 5 小时官网估算：Kimi 约 130 次 / GLM 约 1,900 次 / DS 约 7,800 次",
-      "homeUrl": "https://mirasim.ai",
-      "signupUrl": "https://mirasim.ai/r/go-kx9cd5",
-      "docsUrl": "https://mirasim.ai/docs/zh/quickstart",
-      "recommended": false,
-      "bonus": null,
-      "tags": [
-        "$1/月",
-        "Go 订阅",
-        "多智能体",
-        "邀请赠月",
-        "Claude Code",
-        "Codex"
-      ],
-      "highlights": [
-        "Go套餐 $1/月：低成本体验云端模型，不需要先买高档套餐",
-        "用量优势看 5 小时窗口：官网估算 Kimi K3 约 130 次、GLM 5.3 Flash 约 1,900 次、DS 4.1 Flash 约 7,800 次；同一份额度按不同模型折算，三项不能相加"
-      ],
-      "caveats": "免费的是自带账号 / Key 的工作台接入能力，第三方模型费用另算；Go 是付费套餐，邀请赠月也有开通条件",
-      "online": null,
-      "latencyMs": null,
-      "checkedAt": null,
-      "models": null,
-      "modelsCount": 0,
-      "modelsNote": null,
-      "announcement": null,
-      "mirror": null,
-      "source": "panxunying/ai-coding-welfare",
-      "sources": [
-        "panxunying/ai-coding-welfare"
       ]
     },
     {
