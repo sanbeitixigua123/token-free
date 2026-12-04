@@ -1,17 +1,17 @@
 [
   {
-    "slug": "deepseek",
-    "name": "DeepSeek",
-    "nameEn": "DeepSeek",
+    "slug": "bytedance-doubao",
+    "name": "字节豆包",
+    "nameEn": "ByteDance Doubao",
     "country": "CN",
-    "website": "https://www.deepseek.com",
-    "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
-    "announcementUrl": "https://api-docs.deepseek.com/news",
-    "color": "#4D6BFE",
+    "website": "https://www.volcengine.com/product/doubao",
+    "pricingUrl": "https://www.volcengine.com/docs/82379/1099320",
+    "announcementUrl": null,
+    "color": "#1664FF",
     "cnAccessible": true,
     "tier": 1,
     "activityCount": 4,
-    "activeCount": 1
+    "activeCount": 3
   },
   {
     "slug": "zhipu",
@@ -28,18 +28,18 @@
     "activeCount": 4
   },
   {
-    "slug": "alibaba-qwen",
-    "name": "阿里通义千问",
-    "nameEn": "Alibaba Qwen",
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "nameEn": "DeepSeek",
     "country": "CN",
-    "website": "https://tongyi.aliyun.com",
-    "pricingUrl": "https://help.aliyun.com/zh/model-studio/models",
-    "announcementUrl": null,
-    "color": "#615CED",
+    "website": "https://www.deepseek.com",
+    "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "announcementUrl": "https://api-docs.deepseek.com/news",
+    "color": "#4D6BFE",
     "cnAccessible": true,
     "tier": 1,
-    "activityCount": 2,
-    "activeCount": 2
+    "activityCount": 3,
+    "activeCount": 1
   },
   {
     "slug": "vercel-ai-gateway",
@@ -56,14 +56,14 @@
     "activeCount": 1
   },
   {
-    "slug": "bytedance-doubao",
-    "name": "字节豆包",
-    "nameEn": "ByteDance Doubao",
+    "slug": "alibaba-qwen",
+    "name": "阿里通义千问",
+    "nameEn": "Alibaba Qwen",
     "country": "CN",
-    "website": "https://www.volcengine.com/product/doubao",
-    "pricingUrl": "https://www.volcengine.com/docs/82379/1099320",
+    "website": "https://tongyi.aliyun.com",
+    "pricingUrl": "https://help.aliyun.com/zh/model-studio/models",
     "announcementUrl": null,
-    "color": "#1664FF",
+    "color": "#615CED",
     "cnAccessible": true,
     "tier": 1,
     "activityCount": 1,

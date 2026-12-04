@@ -8,7 +8,7 @@
     {
       "value": "trial",
       "label": "免费试用",
-      "count": 3
+      "count": 4
     },
     {
       "value": "student",
@@ -33,6 +33,11 @@
       "count": 1
     },
     {
+      "value": "enterprise",
+      "label": "企业",
+      "count": 1
+    },
+    {
       "value": "verified",
       "label": "需实名/绑卡",
       "count": 2
@@ -42,7 +47,7 @@
     {
       "value": "active",
       "label": "进行中",
-      "count": 14
+      "count": 15
     },
     {
       "value": "ended",
@@ -54,7 +59,7 @@
     {
       "value": "CN",
       "label": "国内",
-      "count": 15
+      "count": 16
     },
     {
       "value": "GLOBAL",
@@ -64,8 +69,8 @@
   ],
   "providers": [
     {
-      "value": "deepseek",
-      "label": "DeepSeek",
+      "value": "bytedance-doubao",
+      "label": "字节豆包",
       "count": 4
     },
     {
@@ -74,9 +79,9 @@
       "count": 4
     },
     {
-      "value": "alibaba-qwen",
-      "label": "阿里通义千问",
-      "count": 2
+      "value": "deepseek",
+      "label": "DeepSeek",
+      "count": 3
     },
     {
       "value": "vercel-ai-gateway",
@@ -84,8 +89,8 @@
       "count": 1
     },
     {
-      "value": "bytedance-doubao",
-      "label": "字节豆包",
+      "value": "alibaba-qwen",
+      "label": "阿里通义千问",
       "count": 1
     },
     {
@@ -119,11 +124,6 @@
       "value": "code-generation",
       "label": "代码生成",
       "count": 4
-    },
-    {
-      "value": "video-generation",
-      "label": "视频生成",
-      "count": 2
     }
   ],
   "sorts": [
