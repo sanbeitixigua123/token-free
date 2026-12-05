@@ -3,12 +3,12 @@
     {
       "value": "free_credit",
       "label": "免费额度",
-      "count": 13
+      "count": 11
     },
     {
       "value": "trial",
       "label": "免费试用",
-      "count": 4
+      "count": 3
     },
     {
       "value": "student",
@@ -25,7 +25,7 @@
     {
       "value": "new_user",
       "label": "新用户",
-      "count": 6
+      "count": 4
     },
     {
       "value": "student",
@@ -33,21 +33,16 @@
       "count": 1
     },
     {
-      "value": "enterprise",
-      "label": "企业",
-      "count": 1
-    },
-    {
       "value": "verified",
       "label": "需实名/绑卡",
-      "count": 2
+      "count": 1
     }
   ],
   "statuses": [
     {
       "value": "active",
       "label": "进行中",
-      "count": 15
+      "count": 12
     },
     {
       "value": "ended",
@@ -59,7 +54,7 @@
     {
       "value": "CN",
       "label": "国内",
-      "count": 16
+      "count": 13
     },
     {
       "value": "GLOBAL",
@@ -69,19 +64,14 @@
   ],
   "providers": [
     {
-      "value": "bytedance-doubao",
-      "label": "字节豆包",
+      "value": "deepseek",
+      "label": "DeepSeek",
       "count": 4
     },
     {
       "value": "zhipu",
       "label": "智谱 AI",
       "count": 4
-    },
-    {
-      "value": "deepseek",
-      "label": "DeepSeek",
-      "count": 3
     },
     {
       "value": "vercel-ai-gateway",
@@ -118,12 +108,17 @@
     {
       "value": "text-generation",
       "label": "文本生成",
-      "count": 4
+      "count": 3
     },
     {
       "value": "code-generation",
       "label": "代码生成",
-      "count": 4
+      "count": 3
+    },
+    {
+      "value": "video-generation",
+      "label": "视频生成",
+      "count": 1
     }
   ],
   "sorts": [

@@ -1,7 +1,7 @@
 [
   {
-    "id": 5,
-    "fingerprint": "3a86bb95b55697f625a55d8258721e04",
+    "id": 2,
+    "fingerprint": "3604a4498007669815a2084b5583ca52",
     "provider": {
       "slug": "zhipu",
       "name": "智谱 AI",
@@ -11,7 +11,7 @@
       "color": "#3B5BDB",
       "cnAccessible": true
     },
-    "title": "智谱ZCode新用户福利：1亿GLM-5.3 token助力AI编程实战-CSDN博客",
+    "title": "智谱 ZCode 应用周末免费领 1 亿 GLM-5.4 Tokens - 赛博鸡蛋",
     "hook": null,
     "howToClaim": null,
     "caveat": null,
@@ -27,8 +27,91 @@
       "amount": 100000000,
       "unit": "token",
       "unitLabel": "tokens",
-      "text": "1亿GLM-5.3 token",
+      "text": "1 亿 GLM-5.4 Token",
       "display": "1 亿 tokens"
+    },
+    "audience": [
+      "all"
+    ],
+    "audienceLabels": [
+      "所有人"
+    ],
+    "audienceNote": null,
+    "region": "CN",
+    "requiresCard": false,
+    "requiresVerification": null,
+    "startDate": null,
+    "endDate": "2026-12-07",
+    "isRecurring": null,
+    "claimUrl": "https://jidan.si/free/480-zcode-weekend-build-100m-glm-5-4-tokens-1204",
+    "sourceUrl": null,
+    "sourceExcerpt": null,
+    "confidence": 0.93,
+    "reviewStatus": "auto_ok",
+    "status": "active",
+    "statusLabel": "NEW",
+    "daysLeft": 2,
+    "endingSoon": true,
+    "isNew": true,
+    "createdAt": "2026-12-05 10:24:12",
+    "updatedAt": "2026-12-05 10:24:12",
+    "lastVerifiedAt": "2026-12-05 10:24:12",
+    "model": {
+      "slug": "cogvideox-5",
+      "name": "CogVideoX 5",
+      "capability": "video-generation",
+      "capabilityLabel": "视频生成",
+      "capabilities": [
+        "video-generation"
+      ],
+      "contextWindow": null
+    },
+    "endpoint": {
+      "slug": "zhipu--cogvideox-5",
+      "quotaKind": "free_tier",
+      "quotaKindLabel": "免费档位",
+      "quotaRpm": null,
+      "quotaRpd": null,
+      "quotaText": "CogVideoX 开源模型可在智谱开放平台免费试用",
+      "apiBase": "https://open.bigmodel.cn/api/paas/v4",
+      "score": null,
+      "requiresCard": false,
+      "cnAccessible": true,
+      "openaiCompatible": true,
+      "claimUrl": "https://open.bigmodel.cn",
+      "docsUrl": "https://z.ai"
+    }
+  },
+  {
+    "id": 3,
+    "fingerprint": "f05e29c2281dbbcb8c502b3b4e9389d7",
+    "provider": {
+      "slug": "zhipu",
+      "name": "智谱 AI",
+      "nameEn": "Zhipu AI",
+      "country": "CN",
+      "website": "https://www.z.ai",
+      "color": "#3B5BDB",
+      "cnAccessible": true
+    },
+    "title": "ZCode新用户Token领取全攻略：免费额度、活动福利与使用限制一文看懂_百度文库",
+    "hook": null,
+    "howToClaim": null,
+    "caveat": null,
+    "feedback": {
+      "useful": 0,
+      "dead": 0
+    },
+    "summary": null,
+    "category": "trial",
+    "categoryLabel": "免费试用",
+    "benefit": {
+      "kind": "token",
+      "amount": 5000000,
+      "unit": "token",
+      "unitLabel": "tokens",
+      "text": "500万Token",
+      "display": "500 万 tokens"
     },
     "audience": [
       "new_user"
@@ -42,8 +125,8 @@
     "requiresVerification": null,
     "startDate": null,
     "endDate": null,
-    "isRecurring": null,
-    "claimUrl": "https://blog.csdn.net/weixin_42526415/article/details/164017292",
+    "isRecurring": "daily",
+    "claimUrl": "https://wenku.baidu.com/view/c4837fcc0429bd64783e0912a216147917117eee.html",
     "sourceUrl": null,
     "sourceExcerpt": null,
     "confidence": 0.95,
@@ -53,35 +136,11 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 10:59:17",
-    "model": {
-      "slug": "glm-5-3-flash",
-      "name": "GLM-5.3-Flash",
-      "capability": "code-generation",
-      "capabilityLabel": "代码生成",
-      "capabilities": [
-        "code-generation",
-        "text-generation"
-      ],
-      "contextWindow": 1000000
-    },
-    "endpoint": {
-      "slug": "zhipu--glm-5-3-flash",
-      "quotaKind": "credits",
-      "quotaKindLabel": "赠送额度",
-      "quotaRpm": null,
-      "quotaRpd": null,
-      "quotaText": "官方开放平台新用户赠送额度",
-      "apiBase": "https://open.bigmodel.cn/api/paas/v4",
-      "score": null,
-      "requiresCard": false,
-      "cnAccessible": true,
-      "openaiCompatible": true,
-      "claimUrl": "https://open.bigmodel.cn",
-      "docsUrl": "https://z.ai"
-    }
+    "createdAt": "2026-12-05 10:24:12",
+    "updatedAt": "2026-12-05 10:24:12",
+    "lastVerifiedAt": "2026-12-05 18:24:26",
+    "model": null,
+    "endpoint": null
   },
   {
     "id": 1,
@@ -139,9 +198,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 10:59:03",
+    "createdAt": "2026-12-05 10:24:12",
+    "updatedAt": "2026-12-05 10:24:12",
+    "lastVerifiedAt": "2026-12-05 18:24:23",
     "model": {
       "slug": "glm-5-3-flash",
       "name": "GLM-5.3-Flash",
@@ -170,7 +229,7 @@
     }
   },
   {
-    "id": 25,
+    "id": 20,
     "fingerprint": "9d020a9f934ba9b7774f84dbe6eb9cd2",
     "provider": {
       "slug": "baidu-ernie",
@@ -225,69 +284,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 02:58:51",
+    "createdAt": "2026-12-05 10:24:12",
+    "updatedAt": "2026-12-05 10:24:12",
+    "lastVerifiedAt": "2026-12-05 10:24:12",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 15,
-    "fingerprint": "279f7357a5119e5782153bc9af21ec9a",
-    "provider": {
-      "slug": "bytedance-doubao",
-      "name": "字节豆包",
-      "nameEn": "ByteDance Doubao",
-      "country": "CN",
-      "website": "https://www.volcengine.com/product/doubao",
-      "color": "#1664FF",
-      "cnAccessible": true
-    },
-    "title": "新用户免费推理额度：免费额度与领取条件 - quotatick.com",
-    "hook": null,
-    "howToClaim": null,
-    "caveat": null,
-    "feedback": {
-      "useful": 0,
-      "dead": 0
-    },
-    "summary": null,
-    "category": "free_credit",
-    "categoryLabel": "免费额度",
-    "benefit": null,
-    "audience": [
-      "new_user",
-      "verified"
-    ],
-    "audienceLabels": [
-      "新用户",
-      "需实名/绑卡"
-    ],
-    "audienceNote": "新用户、实名",
-    "region": "CN",
-    "requiresCard": false,
-    "requiresVerification": "identity",
-    "startDate": null,
-    "endDate": null,
-    "isRecurring": null,
-    "claimUrl": "https://quotatick.com/zh-cn/deals/volcano-ark-doubao-new-user-free-inference-quota",
-    "sourceUrl": null,
-    "sourceExcerpt": null,
-    "confidence": 0.89,
-    "reviewStatus": "auto_ok",
-    "status": "active",
-    "statusLabel": "NEW",
-    "daysLeft": null,
-    "endingSoon": false,
-    "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 02:58:51",
-    "model": null,
-    "endpoint": null
-  },
-  {
-    "id": 10,
+    "id": 9,
     "fingerprint": "3d3f05c87c03e16403ed70f2ea901bc6",
     "provider": {
       "slug": "alibaba-qwen",
@@ -333,187 +337,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 02:58:51",
+    "createdAt": "2026-12-05 10:24:12",
+    "updatedAt": "2026-12-05 10:24:12",
+    "lastVerifiedAt": "2026-12-05 10:24:12",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 3,
-    "fingerprint": "f05e29c2281dbbcb8c502b3b4e9389d7",
-    "provider": {
-      "slug": "zhipu",
-      "name": "智谱 AI",
-      "nameEn": "Zhipu AI",
-      "country": "CN",
-      "website": "https://www.z.ai",
-      "color": "#3B5BDB",
-      "cnAccessible": true
-    },
-    "title": "ZCode新用户Token领取全攻略：免费额度、活动福利与使用限制一文看懂_百度文库",
-    "hook": null,
-    "howToClaim": null,
-    "caveat": null,
-    "feedback": {
-      "useful": 0,
-      "dead": 0
-    },
-    "summary": null,
-    "category": "free_credit",
-    "categoryLabel": "免费额度",
-    "benefit": null,
-    "audience": [
-      "new_user"
-    ],
-    "audienceLabels": [
-      "新用户"
-    ],
-    "audienceNote": "新用户",
-    "region": "CN",
-    "requiresCard": false,
-    "requiresVerification": null,
-    "startDate": null,
-    "endDate": null,
-    "isRecurring": null,
-    "claimUrl": "https://wenku.baidu.com/view/c4837fcc0429bd64783e0912a216147917117eee.html",
-    "sourceUrl": null,
-    "sourceExcerpt": null,
-    "confidence": 0.89,
-    "reviewStatus": "auto_ok",
-    "status": "active",
-    "statusLabel": "NEW",
-    "daysLeft": null,
-    "endingSoon": false,
-    "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 10:59:05",
-    "model": null,
-    "endpoint": null
-  },
-  {
-    "id": 16,
-    "fingerprint": "e8579768b16ab1fa259409e85ec1198d",
-    "provider": {
-      "slug": "bytedance-doubao",
-      "name": "字节豆包",
-      "nameEn": "ByteDance Doubao",
-      "country": "CN",
-      "website": "https://www.volcengine.com/product/doubao",
-      "color": "#1664FF",
-      "cnAccessible": true
-    },
-    "title": "火山方舟 豆包全系模型 个人开发者 50 万 tokens 免费额度 — 官方优惠与免费额度 | AI 优惠聚合器",
-    "hook": null,
-    "howToClaim": null,
-    "caveat": null,
-    "feedback": {
-      "useful": 0,
-      "dead": 0
-    },
-    "summary": null,
-    "category": "free_credit",
-    "categoryLabel": "免费额度",
-    "benefit": {
-      "kind": "token",
-      "amount": 500000,
-      "unit": "token",
-      "unitLabel": "tokens",
-      "text": "50 万 token",
-      "display": "50 万 tokens"
-    },
-    "audience": [
-      "all"
-    ],
-    "audienceLabels": [
-      "所有人"
-    ],
-    "audienceNote": null,
-    "region": "CN",
-    "requiresCard": false,
-    "requiresVerification": null,
-    "startDate": null,
-    "endDate": null,
-    "isRecurring": null,
-    "claimUrl": "https://buguoshixc.github.io/ai-deals-aggregator/deal/913211f6d165",
-    "sourceUrl": null,
-    "sourceExcerpt": null,
-    "confidence": 0.83,
-    "reviewStatus": "auto_ok",
-    "status": "active",
-    "statusLabel": "NEW",
-    "daysLeft": null,
-    "endingSoon": false,
-    "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 02:58:51",
-    "model": null,
-    "endpoint": null
-  },
-  {
-    "id": 13,
-    "fingerprint": "8dda417ee9b5042ee711e760ecacd3b3",
-    "provider": {
-      "slug": "bytedance-doubao",
-      "name": "字节豆包",
-      "nameEn": "ByteDance Doubao",
-      "country": "CN",
-      "website": "https://www.volcengine.com/product/doubao",
-      "color": "#1664FF",
-      "cnAccessible": true
-    },
-    "title": "火山方舟免费额度教程：开启安心体验模式、领 50 万 Tokens 与调通豆包 API - 赛博鸡蛋",
-    "hook": null,
-    "howToClaim": null,
-    "caveat": null,
-    "feedback": {
-      "useful": 0,
-      "dead": 0
-    },
-    "summary": null,
-    "category": "trial",
-    "categoryLabel": "免费试用",
-    "benefit": {
-      "kind": "token",
-      "amount": 500000,
-      "unit": "token",
-      "unitLabel": "tokens",
-      "text": "50 万 Token",
-      "display": "50 万 tokens"
-    },
-    "audience": [
-      "all"
-    ],
-    "audienceLabels": [
-      "所有人"
-    ],
-    "audienceNote": null,
-    "region": "CN",
-    "requiresCard": false,
-    "requiresVerification": null,
-    "startDate": null,
-    "endDate": null,
-    "isRecurring": null,
-    "claimUrl": "https://jidan.si/guide/volcengine-ark-free-quota",
-    "sourceUrl": null,
-    "sourceExcerpt": null,
-    "confidence": 0.83,
-    "reviewStatus": "auto_ok",
-    "status": "active",
-    "statusLabel": "NEW",
-    "daysLeft": null,
-    "endingSoon": false,
-    "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 02:58:51",
-    "model": null,
-    "endpoint": null
-  },
-  {
-    "id": 7,
+    "id": 6,
     "fingerprint": "928a6e5a2e56ddbfc616b3de2469ce25",
     "provider": {
       "slug": "deepseek",
@@ -566,14 +397,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 02:58:51",
+    "createdAt": "2026-12-05 10:24:12",
+    "updatedAt": "2026-12-05 10:24:12",
+    "lastVerifiedAt": "2026-12-05 10:24:12",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 2,
+    "id": 4,
     "fingerprint": "cf3aa8a5f70d3b585dfee5b74af5ecde",
     "provider": {
       "slug": "zhipu",
@@ -626,9 +457,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 10:59:03",
+    "createdAt": "2026-12-05 10:24:12",
+    "updatedAt": "2026-12-05 10:24:12",
+    "lastVerifiedAt": "2026-12-05 18:24:26",
     "model": {
       "slug": "glm-5-3-flash",
       "name": "GLM-5.3-Flash",
@@ -657,7 +488,7 @@
     }
   },
   {
-    "id": 24,
+    "id": 19,
     "fingerprint": "b50602368423573b5e434e125089bfeb",
     "provider": {
       "slug": "minimax",
@@ -710,14 +541,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 02:58:51",
+    "createdAt": "2026-12-05 10:24:12",
+    "updatedAt": "2026-12-05 10:24:12",
+    "lastVerifiedAt": "2026-12-05 10:24:12",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 34,
+    "id": 29,
     "fingerprint": "81e1489a01cb9b1cd4e93df16dc89c7e",
     "provider": {
       "slug": "deepgram",
@@ -770,14 +601,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 02:58:51",
+    "createdAt": "2026-12-05 10:24:12",
+    "updatedAt": "2026-12-05 10:24:12",
+    "lastVerifiedAt": "2026-12-05 10:24:12",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 23,
+    "id": 18,
     "fingerprint": "7c414ceb962a393efbd2d307408d055c",
     "provider": {
       "slug": "minimax",
@@ -830,14 +661,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 02:58:51",
+    "createdAt": "2026-12-05 10:24:12",
+    "updatedAt": "2026-12-05 10:24:12",
+    "lastVerifiedAt": "2026-12-05 10:24:12",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 20,
+    "id": 15,
     "fingerprint": "de9e5266ebe169d92b10c6a1f299d7d7",
     "provider": {
       "slug": "vercel-ai-gateway",
@@ -890,9 +721,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 02:58:51",
+    "createdAt": "2026-12-05 10:24:12",
+    "updatedAt": "2026-12-05 10:24:12",
+    "lastVerifiedAt": "2026-12-05 10:24:12",
     "model": {
       "slug": "claude-sonnet-5",
       "name": "Claude Sonnet 5",
@@ -921,7 +752,7 @@
     }
   },
   {
-    "id": 26,
+    "id": 21,
     "fingerprint": "7c38800a05076daf7fb454f64069193f",
     "provider": {
       "slug": "tencent-hunyuan",
@@ -974,25 +805,25 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 02:58:51",
+    "createdAt": "2026-12-05 10:24:12",
+    "updatedAt": "2026-12-05 10:24:12",
+    "lastVerifiedAt": "2026-12-05 10:24:12",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 14,
-    "fingerprint": "10ac1ea5473badb5f02fad8490babea5",
+    "id": 8,
+    "fingerprint": "d672c61dee07b1618513317b754be6d9",
     "provider": {
-      "slug": "bytedance-doubao",
-      "name": "字节豆包",
-      "nameEn": "ByteDance Doubao",
+      "slug": "deepseek",
+      "name": "DeepSeek",
+      "nameEn": "DeepSeek",
       "country": "CN",
-      "website": "https://www.volcengine.com/product/doubao",
-      "color": "#1664FF",
+      "website": "https://www.deepseek.com",
+      "color": "#4D6BFE",
       "cnAccessible": true
     },
-    "title": "火山引擎方舟（豆包） 免费 Token 领取攻略（2026 最新） | iGetoken",
+    "title": "DeepSeek Harness官方桌面版正式发布：国庆节使劲蹬 每人白送6元赠金",
     "hook": null,
     "howToClaim": null,
     "caveat": null,
@@ -1001,47 +832,47 @@
       "dead": 0
     },
     "summary": null,
-    "category": "trial",
-    "categoryLabel": "免费试用",
+    "category": "free_credit",
+    "categoryLabel": "免费额度",
     "benefit": {
-      "kind": "token",
-      "amount": 500000,
-      "unit": "token",
-      "unitLabel": "tokens",
-      "text": "50 万 Token",
-      "display": "50 万 tokens"
+      "kind": "credit_cny",
+      "amount": 6,
+      "unit": "CNY",
+      "unitLabel": "元",
+      "text": "6元",
+      "display": "¥6"
     },
     "audience": [
-      "enterprise"
+      "all"
     ],
     "audienceLabels": [
-      "企业"
+      "所有人"
     ],
-    "audienceNote": "企业",
+    "audienceNote": null,
     "region": "CN",
     "requiresCard": false,
     "requiresVerification": null,
     "startDate": null,
-    "endDate": "2026-08-30",
-    "isRecurring": "daily",
-    "claimUrl": "https://igetoken.com/models/volcengine",
+    "endDate": "2026-09-29",
+    "isRecurring": null,
+    "claimUrl": "https://feng.ifeng.com/c/8wp0zxa42br",
     "sourceUrl": null,
     "sourceExcerpt": null,
-    "confidence": 1,
+    "confidence": 0.93,
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -96,
+    "daysLeft": -67,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 02:58:51",
+    "createdAt": "2026-12-05 10:24:12",
+    "updatedAt": "2026-12-05 10:24:12",
+    "lastVerifiedAt": "2026-12-05 10:24:12",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 9,
+    "id": 7,
     "fingerprint": "a27230c4dacd3dbd23a5a12f814834d0",
     "provider": {
       "slug": "deepseek",
@@ -1091,17 +922,17 @@
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -62,
+    "daysLeft": -63,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 02:58:51",
+    "createdAt": "2026-12-05 10:24:12",
+    "updatedAt": "2026-12-05 10:24:12",
+    "lastVerifiedAt": "2026-12-05 10:24:12",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 6,
+    "id": 5,
     "fingerprint": "e3bdf18dd47ebd24eb86996670e9cb13",
     "provider": {
       "slug": "deepseek",
@@ -1151,12 +982,12 @@
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -37,
+    "daysLeft": -38,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-04 02:58:51",
-    "updatedAt": "2026-12-04 02:58:51",
-    "lastVerifiedAt": "2026-12-04 02:58:51",
+    "createdAt": "2026-12-05 10:24:12",
+    "updatedAt": "2026-12-05 10:24:12",
+    "lastVerifiedAt": "2026-12-05 10:24:12",
     "model": null,
     "endpoint": null
   }
