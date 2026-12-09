@@ -55,9 +55,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 12:58:07",
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 14:30:19",
     "model": {
       "slug": "cogvideox-5",
       "name": "CogVideoX 5",
@@ -140,9 +140,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 20:58:22",
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 22:30:31",
     "model": {
       "slug": "glm-5-3-flash",
       "name": "GLM-5.3-Flash",
@@ -171,7 +171,7 @@
     }
   },
   {
-    "id": 26,
+    "id": 28,
     "fingerprint": "9d020a9f934ba9b7774f84dbe6eb9cd2",
     "provider": {
       "slug": "baidu-ernie",
@@ -226,62 +226,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 12:58:07",
-    "model": null,
-    "endpoint": null
-  },
-  {
-    "id": 14,
-    "fingerprint": "316f03b7a1b0603d5beaa4bb4e1b9ca1",
-    "provider": {
-      "slug": "alibaba-qwen",
-      "name": "阿里通义千问",
-      "nameEn": "Alibaba Qwen",
-      "country": "CN",
-      "website": "https://tongyi.aliyun.com",
-      "color": "#615CED",
-      "cnAccessible": true
-    },
-    "title": "新人免费额度 - 阿里云百炼",
-    "hook": null,
-    "howToClaim": null,
-    "caveat": null,
-    "feedback": {
-      "useful": 0,
-      "dead": 0
-    },
-    "summary": null,
-    "category": "free_credit",
-    "categoryLabel": "免费额度",
-    "benefit": null,
-    "audience": [
-      "verified"
-    ],
-    "audienceLabels": [
-      "需实名/绑卡"
-    ],
-    "audienceNote": "实名",
-    "region": "CN",
-    "requiresCard": false,
-    "requiresVerification": "identity",
-    "startDate": null,
-    "endDate": null,
-    "isRecurring": null,
-    "claimUrl": "http://docs.bailian.console.aliyun.com/zh/model-studio/new-free-quota",
-    "sourceUrl": null,
-    "sourceExcerpt": null,
-    "confidence": 0.89,
-    "reviewStatus": "auto_ok",
-    "status": "active",
-    "statusLabel": "NEW",
-    "daysLeft": null,
-    "endingSoon": false,
-    "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 12:58:07",
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 14:30:19",
     "model": null,
     "endpoint": null
   },
@@ -332,62 +279,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 12:58:07",
-    "model": null,
-    "endpoint": null
-  },
-  {
-    "id": 3,
-    "fingerprint": "f05e29c2281dbbcb8c502b3b4e9389d7",
-    "provider": {
-      "slug": "zhipu",
-      "name": "智谱 AI",
-      "nameEn": "Zhipu AI",
-      "country": "CN",
-      "website": "https://www.z.ai",
-      "color": "#3B5BDB",
-      "cnAccessible": true
-    },
-    "title": "ZCode新用户Token领取全攻略：免费额度、活动福利与使用限制一文看懂_百度文库",
-    "hook": null,
-    "howToClaim": null,
-    "caveat": null,
-    "feedback": {
-      "useful": 0,
-      "dead": 0
-    },
-    "summary": null,
-    "category": "trial",
-    "categoryLabel": "免费试用",
-    "benefit": null,
-    "audience": [
-      "new_user"
-    ],
-    "audienceLabels": [
-      "新用户"
-    ],
-    "audienceNote": "新用户",
-    "region": "CN",
-    "requiresCard": false,
-    "requiresVerification": null,
-    "startDate": null,
-    "endDate": null,
-    "isRecurring": "daily",
-    "claimUrl": "https://wenku.baidu.com/view/c4837fcc0429bd64783e0912a216147917117eee.html",
-    "sourceUrl": null,
-    "sourceExcerpt": null,
-    "confidence": 0.89,
-    "reviewStatus": "auto_ok",
-    "status": "active",
-    "statusLabel": "NEW",
-    "daysLeft": null,
-    "endingSoon": false,
-    "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 20:58:23",
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 14:30:19",
     "model": null,
     "endpoint": null
   },
@@ -438,14 +332,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 12:58:07",
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 14:30:19",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 7,
+    "id": 8,
     "fingerprint": "928a6e5a2e56ddbfc616b3de2469ce25",
     "provider": {
       "slug": "deepseek",
@@ -498,9 +392,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 12:58:07",
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 14:30:19",
     "model": null,
     "endpoint": null
   },
@@ -558,9 +452,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 20:58:23",
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 22:30:31",
     "model": {
       "slug": "glm-5-3-flash",
       "name": "GLM-5.3-Flash",
@@ -589,7 +483,7 @@
     }
   },
   {
-    "id": 25,
+    "id": 27,
     "fingerprint": "b50602368423573b5e434e125089bfeb",
     "provider": {
       "slug": "minimax",
@@ -642,14 +536,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 12:58:07",
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 14:30:19",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 35,
+    "id": 37,
     "fingerprint": "81e1489a01cb9b1cd4e93df16dc89c7e",
     "provider": {
       "slug": "deepgram",
@@ -702,14 +596,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 12:58:07",
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 14:30:19",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 24,
+    "id": 26,
     "fingerprint": "7c414ceb962a393efbd2d307408d055c",
     "provider": {
       "slug": "minimax",
@@ -762,14 +656,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 12:58:07",
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 14:30:19",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 21,
+    "id": 23,
     "fingerprint": "de9e5266ebe169d92b10c6a1f299d7d7",
     "provider": {
       "slug": "vercel-ai-gateway",
@@ -822,9 +716,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 12:58:07",
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 14:30:19",
     "model": {
       "slug": "claude-sonnet-5",
       "name": "Claude Sonnet 5",
@@ -853,7 +747,7 @@
     }
   },
   {
-    "id": 18,
+    "id": 20,
     "fingerprint": "8f7462b1b0f1162bfc9cbfa62ccfde42",
     "provider": {
       "slug": "volcengine-ark",
@@ -906,14 +800,97 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 12:58:07",
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 14:30:19",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 27,
+    "id": 16,
+    "fingerprint": "9706383018296726cac5850b2f6d434f",
+    "provider": {
+      "slug": "bytedance-doubao",
+      "name": "字节豆包",
+      "nameEn": "ByteDance Doubao",
+      "country": "CN",
+      "website": "https://www.volcengine.com/product/doubao",
+      "color": "#1664FF",
+      "cnAccessible": true
+    },
+    "title": "web_fetch：限时免费​",
+    "hook": null,
+    "howToClaim": null,
+    "caveat": null,
+    "feedback": {
+      "useful": 0,
+      "dead": 0
+    },
+    "summary": "Seedance Managed Agent 调用搜索和视频合成工具产生的费用。​ 按 Agent 实际调用次数计费，按小时出账。​",
+    "category": "free_credit",
+    "categoryLabel": "免费额度",
+    "benefit": {
+      "kind": "credit_cny",
+      "amount": 0.02,
+      "unit": "CNY",
+      "unitLabel": "元",
+      "text": "0.02 元",
+      "display": "¥0.02"
+    },
+    "audience": [
+      "all"
+    ],
+    "audienceLabels": [
+      "所有人"
+    ],
+    "audienceNote": null,
+    "region": "CN",
+    "requiresCard": false,
+    "requiresVerification": null,
+    "startDate": null,
+    "endDate": null,
+    "isRecurring": null,
+    "claimUrl": "https://www.volcengine.com/docs/82379/1099320",
+    "sourceUrl": "https://www.volcengine.com/docs/82379/1099320",
+    "sourceExcerpt": "web_fetch：限时免费​\n​\nSeedance Managed Agent 调用搜索和视频合成工具产生的费用。​\n按 Agent 实际调用次数计费，按小时出账。​\ngeneral_search：0.02 元/次​",
+    "confidence": 0.69,
+    "reviewStatus": "auto_ok",
+    "status": "active",
+    "statusLabel": "NEW",
+    "daysLeft": null,
+    "endingSoon": false,
+    "isNew": true,
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 14:30:19",
+    "model": {
+      "slug": "seedance-2-5",
+      "name": "Seedance 2.5",
+      "capability": "video-generation",
+      "capabilityLabel": "视频生成",
+      "capabilities": [
+        "video-generation"
+      ],
+      "contextWindow": null
+    },
+    "endpoint": {
+      "slug": "bytedance-doubao--seedance-2-5",
+      "quotaKind": "free_tier",
+      "quotaKindLabel": "免费档位",
+      "quotaRpm": null,
+      "quotaRpd": null,
+      "quotaText": "新用户免费额度与限时活动",
+      "apiBase": null,
+      "score": null,
+      "requiresCard": false,
+      "cnAccessible": true,
+      "openaiCompatible": true,
+      "claimUrl": "https://console.volcengine.com",
+      "docsUrl": "https://www.volcengine.com/docs"
+    }
+  },
+  {
+    "id": 29,
     "fingerprint": "7c38800a05076daf7fb454f64069193f",
     "provider": {
       "slug": "tencent-hunyuan",
@@ -966,14 +943,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 12:58:07",
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 14:30:19",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 10,
+    "id": 9,
     "fingerprint": "d672c61dee07b1618513317b754be6d9",
     "provider": {
       "slug": "deepseek",
@@ -1023,17 +1000,17 @@
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -70,
+    "daysLeft": -71,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 12:58:07",
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 14:30:19",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 8,
+    "id": 7,
     "fingerprint": "a27230c4dacd3dbd23a5a12f814834d0",
     "provider": {
       "slug": "deepseek",
@@ -1083,12 +1060,12 @@
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -66,
+    "daysLeft": -67,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 12:58:07",
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 14:30:19",
     "model": null,
     "endpoint": null
   },
@@ -1143,12 +1120,12 @@
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -41,
+    "daysLeft": -42,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-08 12:58:07",
-    "updatedAt": "2026-12-08 12:58:07",
-    "lastVerifiedAt": "2026-12-08 12:58:07",
+    "createdAt": "2026-12-09 14:30:19",
+    "updatedAt": "2026-12-09 14:30:19",
+    "lastVerifiedAt": "2026-12-09 14:30:19",
     "model": null,
     "endpoint": null
   }
