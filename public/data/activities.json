@@ -55,9 +55,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 14:30:19",
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-10 16:35:55",
     "model": {
       "slug": "cogvideox-5",
       "name": "CogVideoX 5",
@@ -75,6 +75,90 @@
       "quotaRpm": null,
       "quotaRpd": null,
       "quotaText": "CogVideoX 开源模型可在智谱开放平台免费试用",
+      "apiBase": "https://open.bigmodel.cn/api/paas/v4",
+      "score": null,
+      "requiresCard": false,
+      "cnAccessible": true,
+      "openaiCompatible": true,
+      "claimUrl": "https://open.bigmodel.cn",
+      "docsUrl": "https://z.ai"
+    }
+  },
+  {
+    "id": 4,
+    "fingerprint": "650b8f0736f5414caeb8163b065899ad",
+    "provider": {
+      "slug": "zhipu",
+      "name": "智谱 AI",
+      "nameEn": "Zhipu AI",
+      "country": "CN",
+      "website": "https://www.z.ai",
+      "color": "#3B5BDB",
+      "cnAccessible": true
+    },
+    "title": "GLM-5.3 × ZCode 免费周末：新用户领 1 亿 Token",
+    "hook": null,
+    "howToClaim": null,
+    "caveat": null,
+    "feedback": {
+      "useful": 0,
+      "dead": 0
+    },
+    "summary": null,
+    "category": "free_credit",
+    "categoryLabel": "免费额度",
+    "benefit": {
+      "kind": "token",
+      "amount": 100000000,
+      "unit": "token",
+      "unitLabel": "tokens",
+      "text": "1 亿 Token",
+      "display": "1 亿 tokens"
+    },
+    "audience": [
+      "new_user"
+    ],
+    "audienceLabels": [
+      "新用户"
+    ],
+    "audienceNote": "新用户",
+    "region": "CN",
+    "requiresCard": false,
+    "requiresVerification": null,
+    "startDate": null,
+    "endDate": null,
+    "isRecurring": null,
+    "claimUrl": "https://freeaiapi.org/zh-cn/articles/zcode-free-weekend-100m-tokens",
+    "sourceUrl": null,
+    "sourceExcerpt": null,
+    "confidence": 0.95,
+    "reviewStatus": "auto_ok",
+    "status": "active",
+    "statusLabel": "NEW",
+    "daysLeft": null,
+    "endingSoon": false,
+    "isNew": true,
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-10 16:35:55",
+    "model": {
+      "slug": "glm-5-3-flash",
+      "name": "GLM-5.3-Flash",
+      "capability": "code-generation",
+      "capabilityLabel": "代码生成",
+      "capabilities": [
+        "code-generation",
+        "text-generation"
+      ],
+      "contextWindow": 1000000
+    },
+    "endpoint": {
+      "slug": "zhipu--glm-5-3-flash",
+      "quotaKind": "credits",
+      "quotaKindLabel": "赠送额度",
+      "quotaRpm": null,
+      "quotaRpd": null,
+      "quotaText": "官方开放平台新用户赠送额度",
       "apiBase": "https://open.bigmodel.cn/api/paas/v4",
       "score": null,
       "requiresCard": false,
@@ -140,9 +224,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 22:30:31",
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-11 00:36:07",
     "model": {
       "slug": "glm-5-3-flash",
       "name": "GLM-5.3-Flash",
@@ -171,7 +255,7 @@
     }
   },
   {
-    "id": 28,
+    "id": 24,
     "fingerprint": "9d020a9f934ba9b7774f84dbe6eb9cd2",
     "provider": {
       "slug": "baidu-ernie",
@@ -226,14 +310,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 14:30:19",
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-10 16:35:55",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 11,
+    "id": 10,
     "fingerprint": "3d3f05c87c03e16403ed70f2ea901bc6",
     "provider": {
       "slug": "alibaba-qwen",
@@ -279,14 +363,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 14:30:19",
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-10 16:35:55",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 13,
+    "id": 12,
     "fingerprint": "27e2f4f7f8b2754f34f6c73bd78d5176",
     "provider": {
       "slug": "alibaba-qwen",
@@ -332,9 +416,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 14:30:19",
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-10 16:35:55",
     "model": null,
     "endpoint": null
   },
@@ -392,9 +476,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 14:30:19",
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-10 16:35:55",
     "model": null,
     "endpoint": null
   },
@@ -452,9 +536,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 22:30:31",
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-11 00:36:07",
     "model": {
       "slug": "glm-5-3-flash",
       "name": "GLM-5.3-Flash",
@@ -483,7 +567,7 @@
     }
   },
   {
-    "id": 27,
+    "id": 23,
     "fingerprint": "b50602368423573b5e434e125089bfeb",
     "provider": {
       "slug": "minimax",
@@ -536,14 +620,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 14:30:19",
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-10 16:35:55",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 37,
+    "id": 33,
     "fingerprint": "81e1489a01cb9b1cd4e93df16dc89c7e",
     "provider": {
       "slug": "deepgram",
@@ -596,14 +680,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 14:30:19",
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-10 16:35:55",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 26,
+    "id": 22,
     "fingerprint": "7c414ceb962a393efbd2d307408d055c",
     "provider": {
       "slug": "minimax",
@@ -656,14 +740,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 14:30:19",
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-10 16:35:55",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 23,
+    "id": 19,
     "fingerprint": "de9e5266ebe169d92b10c6a1f299d7d7",
     "provider": {
       "slug": "vercel-ai-gateway",
@@ -716,9 +800,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 14:30:19",
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-10 16:35:55",
     "model": {
       "slug": "claude-sonnet-5",
       "name": "Claude Sonnet 5",
@@ -745,66 +829,6 @@
       "claimUrl": "https://vercel.com/ai",
       "docsUrl": "https://sdk.vercel.ai"
     }
-  },
-  {
-    "id": 20,
-    "fingerprint": "8f7462b1b0f1162bfc9cbfa62ccfde42",
-    "provider": {
-      "slug": "volcengine-ark",
-      "name": "火山引擎方舟",
-      "nameEn": "Volcengine Ark",
-      "country": "CN",
-      "website": "https://www.volcengine.com",
-      "color": "#1664FF",
-      "cnAccessible": true
-    },
-    "title": "web_fetch：限时免费​",
-    "hook": null,
-    "howToClaim": null,
-    "caveat": null,
-    "feedback": {
-      "useful": 0,
-      "dead": 0
-    },
-    "summary": "Seedance Managed Agent 调用搜索和视频合成工具产生的费用。​ 按 Agent 实际调用次数计费，按小时出账。​",
-    "category": "free_credit",
-    "categoryLabel": "免费额度",
-    "benefit": {
-      "kind": "credit_cny",
-      "amount": 0.02,
-      "unit": "CNY",
-      "unitLabel": "元",
-      "text": "0.02 元",
-      "display": "¥0.02"
-    },
-    "audience": [
-      "all"
-    ],
-    "audienceLabels": [
-      "所有人"
-    ],
-    "audienceNote": null,
-    "region": "CN",
-    "requiresCard": false,
-    "requiresVerification": null,
-    "startDate": null,
-    "endDate": null,
-    "isRecurring": null,
-    "claimUrl": "https://www.volcengine.com/docs/82379/1099320",
-    "sourceUrl": "https://www.volcengine.com/docs/82379/1099320",
-    "sourceExcerpt": "web_fetch：限时免费​\n​\nSeedance Managed Agent 调用搜索和视频合成工具产生的费用。​\n按 Agent 实际调用次数计费，按小时出账。​\ngeneral_search：0.02 元/次​",
-    "confidence": 0.69,
-    "reviewStatus": "auto_ok",
-    "status": "active",
-    "statusLabel": "NEW",
-    "daysLeft": null,
-    "endingSoon": false,
-    "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 14:30:19",
-    "model": null,
-    "endpoint": null
   },
   {
     "id": 16,
@@ -860,9 +884,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 14:30:19",
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-10 16:35:55",
     "model": {
       "slug": "seedance-2-5",
       "name": "Seedance 2.5",
@@ -890,7 +914,7 @@
     }
   },
   {
-    "id": 29,
+    "id": 25,
     "fingerprint": "7c38800a05076daf7fb454f64069193f",
     "provider": {
       "slug": "tencent-hunyuan",
@@ -943,9 +967,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 14:30:19",
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-10 16:35:55",
     "model": null,
     "endpoint": null
   },
@@ -1000,12 +1024,12 @@
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -71,
+    "daysLeft": -73,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 14:30:19",
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-10 16:35:55",
     "model": null,
     "endpoint": null
   },
@@ -1060,12 +1084,12 @@
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -67,
+    "daysLeft": -69,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 14:30:19",
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-10 16:35:55",
     "model": null,
     "endpoint": null
   },
@@ -1120,12 +1144,12 @@
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -42,
+    "daysLeft": -44,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-09 14:30:19",
-    "updatedAt": "2026-12-09 14:30:19",
-    "lastVerifiedAt": "2026-12-09 14:30:19",
+    "createdAt": "2026-12-10 16:35:55",
+    "updatedAt": "2026-12-10 16:35:55",
+    "lastVerifiedAt": "2026-12-10 16:35:55",
     "model": null,
     "endpoint": null
   }
