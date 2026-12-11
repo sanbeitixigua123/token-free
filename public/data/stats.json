@@ -3,7 +3,7 @@
   "active": 14,
   "upcoming": 0,
   "ended": 3,
-  "endingSoon": 0,
+  "endingSoon": 1,
   "newToday": 17,
   "providers": 9,
   "providersTracked": 52,
@@ -14,9 +14,9 @@
   },
   "providerCount": 9,
   "lastRun": {
-    "finished_at": "2026-12-10 16:35:55",
+    "finished_at": "2026-12-11 17:51:32",
     "status": "partial",
-    "items_new": 37,
+    "items_new": 30,
     "sources_ok": 104,
     "sources_total": 106
   }
