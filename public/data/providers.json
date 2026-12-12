@@ -10,8 +10,8 @@
     "color": "#4D6BFE",
     "cnAccessible": true,
     "tier": 1,
-    "activityCount": 4,
-    "activeCount": 2
+    "activityCount": 3,
+    "activeCount": 0
   },
   {
     "slug": "zhipu",
@@ -24,8 +24,8 @@
     "color": "#3B5BDB",
     "cnAccessible": true,
     "tier": 1,
-    "activityCount": 4,
-    "activeCount": 4
+    "activityCount": 3,
+    "activeCount": 3
   },
   {
     "slug": "alibaba-qwen",
@@ -39,7 +39,7 @@
     "cnAccessible": true,
     "tier": 1,
     "activityCount": 2,
-    "activeCount": 1
+    "activeCount": 2
   },
   {
     "slug": "vercel-ai-gateway",
@@ -294,20 +294,6 @@
     "activeCount": 1
   },
   {
-    "slug": "minimax",
-    "name": "MiniMax 稀宇科技",
-    "nameEn": "MiniMax",
-    "country": "CN",
-    "website": "https://www.minimaxi.com",
-    "pricingUrl": "https://platform.minimaxi.com/document/price",
-    "announcementUrl": null,
-    "color": "#F23F5D",
-    "cnAccessible": true,
-    "tier": 2,
-    "activityCount": 2,
-    "activeCount": 2
-  },
-  {
     "slug": "deepgram",
     "name": "Deepgram",
     "nameEn": "Deepgram",
@@ -456,6 +442,20 @@
     "pricingUrl": "https://www.jetbrains.com/ai/pricing",
     "announcementUrl": "https://www.jetbrains.com/community/education/",
     "color": "#FE315D",
+    "cnAccessible": true,
+    "tier": 2,
+    "activityCount": 0,
+    "activeCount": 1
+  },
+  {
+    "slug": "minimax",
+    "name": "MiniMax 稀宇科技",
+    "nameEn": "MiniMax",
+    "country": "CN",
+    "website": "https://www.minimaxi.com",
+    "pricingUrl": "https://platform.minimaxi.com/document/price",
+    "announcementUrl": null,
+    "color": "#F23F5D",
     "cnAccessible": true,
     "tier": 2,
     "activityCount": 0,
