@@ -1,5 +1,19 @@
 [
   {
+    "slug": "zhipu",
+    "name": "智谱 AI",
+    "nameEn": "Zhipu AI",
+    "country": "CN",
+    "website": "https://www.z.ai",
+    "pricingUrl": "https://open.bigmodel.cn/pricing",
+    "announcementUrl": "https://www.z.ai/blog",
+    "color": "#3B5BDB",
+    "cnAccessible": true,
+    "tier": 1,
+    "activityCount": 4,
+    "activeCount": 3
+  },
+  {
     "slug": "deepseek",
     "name": "DeepSeek",
     "nameEn": "DeepSeek",
@@ -11,21 +25,7 @@
     "cnAccessible": true,
     "tier": 1,
     "activityCount": 3,
-    "activeCount": 0
-  },
-  {
-    "slug": "zhipu",
-    "name": "智谱 AI",
-    "nameEn": "Zhipu AI",
-    "country": "CN",
-    "website": "https://www.z.ai",
-    "pricingUrl": "https://open.bigmodel.cn/pricing",
-    "announcementUrl": "https://www.z.ai/blog",
-    "color": "#3B5BDB",
-    "cnAccessible": true,
-    "tier": 1,
-    "activityCount": 3,
-    "activeCount": 3
+    "activeCount": 1
   },
   {
     "slug": "alibaba-qwen",
@@ -38,8 +38,8 @@
     "color": "#615CED",
     "cnAccessible": true,
     "tier": 1,
-    "activityCount": 2,
-    "activeCount": 2
+    "activityCount": 3,
+    "activeCount": 3
   },
   {
     "slug": "vercel-ai-gateway",
@@ -322,20 +322,6 @@
     "activeCount": 1
   },
   {
-    "slug": "community",
-    "name": "社区渠道",
-    "nameEn": "Community",
-    "country": "CN",
-    "website": "https://linux.do",
-    "pricingUrl": null,
-    "announcementUrl": null,
-    "color": "#8b5cf6",
-    "cnAccessible": true,
-    "tier": 2,
-    "activityCount": 1,
-    "activeCount": 1
-  },
-  {
     "slug": "tencent-hunyuan",
     "name": "腾讯混元",
     "nameEn": "Tencent Hunyuan",
@@ -554,6 +540,20 @@
     "pricingUrl": "https://comate.baidu.com/",
     "announcementUrl": "https://comate.baidu.com/",
     "color": "#2932E1",
+    "cnAccessible": true,
+    "tier": 2,
+    "activityCount": 0,
+    "activeCount": 1
+  },
+  {
+    "slug": "community",
+    "name": "社区渠道",
+    "nameEn": "Community",
+    "country": "CN",
+    "website": "https://linux.do",
+    "pricingUrl": null,
+    "announcementUrl": null,
+    "color": "#8b5cf6",
     "cnAccessible": true,
     "tier": 2,
     "activityCount": 0,
