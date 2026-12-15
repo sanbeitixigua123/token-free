@@ -20,12 +20,12 @@
     {
       "value": "all",
       "label": "所有人",
-      "count": 8
+      "count": 7
     },
     {
       "value": "new_user",
       "label": "新用户",
-      "count": 5
+      "count": 6
     },
     {
       "value": "student",
@@ -33,14 +33,14 @@
       "count": 1
     },
     {
-      "value": "startup",
-      "label": "初创团队",
+      "value": "enterprise",
+      "label": "企业",
       "count": 1
     },
     {
       "value": "verified",
       "label": "需实名/绑卡",
-      "count": 1
+      "count": 2
     }
   ],
   "statuses": [
@@ -59,12 +59,12 @@
     {
       "value": "CN",
       "label": "国内",
-      "count": 12
+      "count": 11
     },
     {
       "value": "GLOBAL",
       "label": "海外",
-      "count": 2
+      "count": 3
     }
   ],
   "providers": [
@@ -74,19 +74,19 @@
       "count": 4
     },
     {
-      "value": "deepseek",
-      "label": "DeepSeek",
-      "count": 3
-    },
-    {
       "value": "alibaba-qwen",
       "label": "阿里通义千问",
       "count": 3
     },
     {
+      "value": "deepseek",
+      "label": "DeepSeek",
+      "count": 2
+    },
+    {
       "value": "vercel-ai-gateway",
       "label": "Vercel AI Gateway",
-      "count": 1
+      "count": 2
     },
     {
       "value": "deepgram",
@@ -108,17 +108,17 @@
     {
       "value": "text-generation",
       "label": "文本生成",
-      "count": 4
+      "count": 3
     },
     {
       "value": "code-generation",
       "label": "代码生成",
-      "count": 4
+      "count": 3
     },
     {
       "value": "video-generation",
       "label": "视频生成",
-      "count": 1
+      "count": 2
     }
   ],
   "sorts": [

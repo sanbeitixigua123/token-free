@@ -14,20 +14,6 @@
     "activeCount": 3
   },
   {
-    "slug": "deepseek",
-    "name": "DeepSeek",
-    "nameEn": "DeepSeek",
-    "country": "CN",
-    "website": "https://www.deepseek.com",
-    "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
-    "announcementUrl": "https://api-docs.deepseek.com/news",
-    "color": "#4D6BFE",
-    "cnAccessible": true,
-    "tier": 1,
-    "activityCount": 3,
-    "activeCount": 1
-  },
-  {
     "slug": "alibaba-qwen",
     "name": "阿里通义千问",
     "nameEn": "Alibaba Qwen",
@@ -42,6 +28,20 @@
     "activeCount": 3
   },
   {
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "nameEn": "DeepSeek",
+    "country": "CN",
+    "website": "https://www.deepseek.com",
+    "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "announcementUrl": "https://api-docs.deepseek.com/news",
+    "color": "#4D6BFE",
+    "cnAccessible": true,
+    "tier": 1,
+    "activityCount": 2,
+    "activeCount": 0
+  },
+  {
     "slug": "vercel-ai-gateway",
     "name": "Vercel AI Gateway",
     "nameEn": "Vercel AI Gateway",
@@ -52,8 +52,8 @@
     "color": "#000000",
     "cnAccessible": false,
     "tier": 1,
-    "activityCount": 1,
-    "activeCount": 1
+    "activityCount": 2,
+    "activeCount": 2
   },
   {
     "slug": "anthropic",

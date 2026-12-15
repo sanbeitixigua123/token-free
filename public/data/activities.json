@@ -1,90 +1,6 @@
 [
   {
-    "id": 3,
-    "fingerprint": "44c226ba5870ca1f17d23e708881c8ab",
-    "provider": {
-      "slug": "zhipu",
-      "name": "智谱 AI",
-      "nameEn": "Zhipu AI",
-      "country": "CN",
-      "website": "https://www.z.ai",
-      "color": "#3B5BDB",
-      "cnAccessible": true
-    },
-    "title": "智谱ZCode与GLM-5.3模型深度体验：1亿Token免费额度使用全指南-CSDN博客",
-    "hook": null,
-    "howToClaim": null,
-    "caveat": null,
-    "feedback": {
-      "useful": 0,
-      "dead": 0
-    },
-    "summary": null,
-    "category": "trial",
-    "categoryLabel": "免费试用",
-    "benefit": {
-      "kind": "token",
-      "amount": 100000000,
-      "unit": "token",
-      "unitLabel": "tokens",
-      "text": "1亿Token",
-      "display": "1 亿 tokens"
-    },
-    "audience": [
-      "startup"
-    ],
-    "audienceLabels": [
-      "初创团队"
-    ],
-    "audienceNote": "初创",
-    "region": "CN",
-    "requiresCard": false,
-    "requiresVerification": null,
-    "startDate": null,
-    "endDate": null,
-    "isRecurring": "daily",
-    "claimUrl": "https://blog.csdn.net/weixin_30240349/article/details/95594324",
-    "sourceUrl": null,
-    "sourceExcerpt": null,
-    "confidence": 0.95,
-    "reviewStatus": "auto_ok",
-    "status": "active",
-    "statusLabel": "NEW",
-    "daysLeft": null,
-    "endingSoon": false,
-    "isNew": true,
-    "createdAt": "2026-12-14 17:02:14",
-    "updatedAt": "2026-12-14 17:02:14",
-    "lastVerifiedAt": "2026-12-15 01:02:40",
-    "model": {
-      "slug": "glm-5-3-flash",
-      "name": "GLM-5.3-Flash",
-      "capability": "code-generation",
-      "capabilityLabel": "代码生成",
-      "capabilities": [
-        "code-generation",
-        "text-generation"
-      ],
-      "contextWindow": 1000000
-    },
-    "endpoint": {
-      "slug": "zhipu--glm-5-3-flash",
-      "quotaKind": "credits",
-      "quotaKindLabel": "赠送额度",
-      "quotaRpm": null,
-      "quotaRpd": null,
-      "quotaText": "官方开放平台新用户赠送额度",
-      "apiBase": "https://open.bigmodel.cn/api/paas/v4",
-      "score": null,
-      "requiresCard": false,
-      "cnAccessible": true,
-      "openaiCompatible": true,
-      "claimUrl": "https://open.bigmodel.cn",
-      "docsUrl": "https://z.ai"
-    }
-  },
-  {
-    "id": 2,
+    "id": 4,
     "fingerprint": "b21fc69c59c9f44b3fd1c1d6ce4153ed",
     "provider": {
       "slug": "zhipu",
@@ -137,9 +53,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-14 17:02:14",
-    "updatedAt": "2026-12-14 17:02:14",
-    "lastVerifiedAt": "2026-12-15 01:02:29",
+    "createdAt": "2026-12-15 21:23:47",
+    "updatedAt": "2026-12-15 21:23:47",
+    "lastVerifiedAt": "2026-12-16 05:24:03",
     "model": {
       "slug": "glm-5-3-flash",
       "name": "GLM-5.3-Flash",
@@ -168,7 +84,7 @@
     }
   },
   {
-    "id": 1,
+    "id": 2,
     "fingerprint": "df9da6d5f9c9679259322c71905fc4a4",
     "provider": {
       "slug": "zhipu",
@@ -223,9 +139,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-14 17:02:14",
-    "updatedAt": "2026-12-14 17:02:14",
-    "lastVerifiedAt": "2026-12-15 01:02:29",
+    "createdAt": "2026-12-15 21:23:47",
+    "updatedAt": "2026-12-15 21:23:47",
+    "lastVerifiedAt": "2026-12-16 05:24:03",
     "model": {
       "slug": "glm-5-3-flash",
       "name": "GLM-5.3-Flash",
@@ -254,7 +170,92 @@
     }
   },
   {
-    "id": 23,
+    "id": 1,
+    "fingerprint": "6d533ee880afafd9ca9dafed4d99eed5",
+    "provider": {
+      "slug": "zhipu",
+      "name": "智谱 AI",
+      "nameEn": "Zhipu AI",
+      "country": "CN",
+      "website": "https://www.z.ai",
+      "color": "#3B5BDB",
+      "cnAccessible": true
+    },
+    "title": "上新活动 - 智谱ai开放文档",
+    "hook": null,
+    "howToClaim": null,
+    "caveat": null,
+    "feedback": {
+      "useful": 0,
+      "dead": 0
+    },
+    "summary": null,
+    "category": "free_credit",
+    "categoryLabel": "免费额度",
+    "benefit": {
+      "kind": "token",
+      "amount": 20000000,
+      "unit": "token",
+      "unitLabel": "tokens",
+      "text": "2000 万 GLM-4.5-Air Token",
+      "display": "2000 万 tokens"
+    },
+    "audience": [
+      "new_user",
+      "verified"
+    ],
+    "audienceLabels": [
+      "新用户",
+      "需实名/绑卡"
+    ],
+    "audienceNote": "新用户、实名",
+    "region": "CN",
+    "requiresCard": false,
+    "requiresVerification": "identity",
+    "startDate": null,
+    "endDate": null,
+    "isRecurring": null,
+    "claimUrl": "https://docs.bigmodel.cn/cn/update/promotion",
+    "sourceUrl": null,
+    "sourceExcerpt": null,
+    "confidence": 0.95,
+    "reviewStatus": "auto_ok",
+    "status": "active",
+    "statusLabel": "NEW",
+    "daysLeft": null,
+    "endingSoon": false,
+    "isNew": true,
+    "createdAt": "2026-12-15 21:23:47",
+    "updatedAt": "2026-12-15 21:23:47",
+    "lastVerifiedAt": "2026-12-15 21:23:47",
+    "model": {
+      "slug": "cogvideox-5",
+      "name": "CogVideoX 5",
+      "capability": "video-generation",
+      "capabilityLabel": "视频生成",
+      "capabilities": [
+        "video-generation"
+      ],
+      "contextWindow": null
+    },
+    "endpoint": {
+      "slug": "zhipu--cogvideox-5",
+      "quotaKind": "free_tier",
+      "quotaKindLabel": "免费档位",
+      "quotaRpm": null,
+      "quotaRpd": null,
+      "quotaText": "CogVideoX 开源模型可在智谱开放平台免费试用",
+      "apiBase": "https://open.bigmodel.cn/api/paas/v4",
+      "score": null,
+      "requiresCard": false,
+      "cnAccessible": true,
+      "openaiCompatible": true,
+      "claimUrl": "https://open.bigmodel.cn",
+      "docsUrl": "https://z.ai"
+    }
+  },
+  {
+    "id": 20,
     "fingerprint": "9d020a9f934ba9b7774f84dbe6eb9cd2",
     "provider": {
       "slug": "baidu-ernie",
@@ -309,14 +310,74 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-14 17:02:14",
-    "updatedAt": "2026-12-14 17:02:14",
-    "lastVerifiedAt": "2026-12-14 17:02:14",
+    "createdAt": "2026-12-15 21:23:47",
+    "updatedAt": "2026-12-15 21:23:47",
+    "lastVerifiedAt": "2026-12-15 21:23:47",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 10,
+    "id": 16,
+    "fingerprint": "427c780bfc70cb421f9f7beea02e74e0",
+    "provider": {
+      "slug": "vercel-ai-gateway",
+      "name": "Vercel AI Gateway",
+      "nameEn": "Vercel AI Gateway",
+      "country": "US",
+      "website": "https://vercel.com/ai",
+      "color": "#000000",
+      "cnAccessible": false
+    },
+    "title": "Pro (not during a trial), Enterprise, purchased credits, or active Token Pass",
+    "hook": null,
+    "howToClaim": null,
+    "caveat": null,
+    "feedback": {
+      "useful": 0,
+      "dead": 0
+    },
+    "summary": "Team-wide ZDR or Audited ZDR $0.10 per 1,000 billed requests",
+    "category": "trial",
+    "categoryLabel": "免费试用",
+    "benefit": {
+      "kind": "credit_usd",
+      "amount": 0.1,
+      "unit": "USD",
+      "unitLabel": "美元",
+      "text": "$0.10",
+      "display": "$0.1"
+    },
+    "audience": [
+      "enterprise"
+    ],
+    "audienceLabels": [
+      "企业"
+    ],
+    "audienceNote": "enterprise",
+    "region": "GLOBAL",
+    "requiresCard": false,
+    "requiresVerification": null,
+    "startDate": null,
+    "endDate": null,
+    "isRecurring": null,
+    "claimUrl": "https://vercel.com/docs/ai-gateway/pricing",
+    "sourceUrl": "https://vercel.com/docs/ai-gateway/pricing",
+    "sourceExcerpt": "Pro (not during a trial), Enterprise, purchased credits, or active Token Pass\nTeam-wide ZDR or Audited ZDR\n$0.10 per 1,000 billed requests\nPro (not during a trial), Enterprise, purchased credits, or active Token Pass\nHobby teams and teams on a Pro trial need purchased credits (free credits don't count) or an active Token Pass to use ZDR or Audited ZDR. Audited ZDR (standard or strict) uses the same $0.10 per 1,000 billed requests ZDR rate, and the ZDR fee never applies twice: if both regular ZDR",
+    "confidence": 0.89,
+    "reviewStatus": "auto_ok",
+    "status": "active",
+    "statusLabel": "NEW",
+    "daysLeft": null,
+    "endingSoon": false,
+    "isNew": true,
+    "createdAt": "2026-12-15 21:23:47",
+    "updatedAt": "2026-12-15 21:23:47",
+    "lastVerifiedAt": "2026-12-15 21:23:47",
+    "model": null,
+    "endpoint": null
+  },
+  {
+    "id": 9,
     "fingerprint": "3d3f05c87c03e16403ed70f2ea901bc6",
     "provider": {
       "slug": "alibaba-qwen",
@@ -362,14 +423,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-14 17:02:14",
-    "updatedAt": "2026-12-14 17:02:14",
-    "lastVerifiedAt": "2026-12-14 17:02:14",
+    "createdAt": "2026-12-15 21:23:47",
+    "updatedAt": "2026-12-15 21:23:47",
+    "lastVerifiedAt": "2026-12-15 21:23:47",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 13,
+    "id": 11,
     "fingerprint": "316f03b7a1b0603d5beaa4bb4e1b9ca1",
     "provider": {
       "slug": "alibaba-qwen",
@@ -422,14 +483,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-14 17:02:14",
-    "updatedAt": "2026-12-14 17:02:14",
-    "lastVerifiedAt": "2026-12-14 17:02:14",
+    "createdAt": "2026-12-15 21:23:47",
+    "updatedAt": "2026-12-15 21:23:47",
+    "lastVerifiedAt": "2026-12-15 21:23:47",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 12,
+    "id": 10,
     "fingerprint": "27e2f4f7f8b2754f34f6c73bd78d5176",
     "provider": {
       "slug": "alibaba-qwen",
@@ -475,74 +536,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-14 17:02:14",
-    "updatedAt": "2026-12-14 17:02:14",
-    "lastVerifiedAt": "2026-12-14 17:02:14",
+    "createdAt": "2026-12-15 21:23:47",
+    "updatedAt": "2026-12-15 21:23:47",
+    "lastVerifiedAt": "2026-12-15 21:23:47",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 8,
-    "fingerprint": "a0647d98fe6f4be7a86b0dd4cf60bba6",
-    "provider": {
-      "slug": "deepseek",
-      "name": "DeepSeek",
-      "nameEn": "DeepSeek",
-      "country": "CN",
-      "website": "https://www.deepseek.com",
-      "color": "#4D6BFE",
-      "cnAccessible": true
-    },
-    "title": "DeepSeek Harness 桌面预览版发布时，6 元赠金怎样领取？ - DENGHY",
-    "hook": null,
-    "howToClaim": null,
-    "caveat": null,
-    "feedback": {
-      "useful": 0,
-      "dead": 0
-    },
-    "summary": null,
-    "category": "free_credit",
-    "categoryLabel": "免费额度",
-    "benefit": {
-      "kind": "credit_cny",
-      "amount": 6,
-      "unit": "CNY",
-      "unitLabel": "元",
-      "text": "6 元",
-      "display": "¥6"
-    },
-    "audience": [
-      "all"
-    ],
-    "audienceLabels": [
-      "所有人"
-    ],
-    "audienceNote": null,
-    "region": "CN",
-    "requiresCard": false,
-    "requiresVerification": null,
-    "startDate": null,
-    "endDate": null,
-    "isRecurring": null,
-    "claimUrl": "https://www.denghy.cn/articles/deepseek-harness-desktop-launch",
-    "sourceUrl": null,
-    "sourceExcerpt": null,
-    "confidence": 0.83,
-    "reviewStatus": "auto_ok",
-    "status": "active",
-    "statusLabel": "NEW",
-    "daysLeft": null,
-    "endingSoon": false,
-    "isNew": true,
-    "createdAt": "2026-12-14 17:02:14",
-    "updatedAt": "2026-12-14 17:02:14",
-    "lastVerifiedAt": "2026-12-14 17:02:14",
-    "model": null,
-    "endpoint": null
-  },
-  {
-    "id": 28,
+    "id": 25,
     "fingerprint": "81e1489a01cb9b1cd4e93df16dc89c7e",
     "provider": {
       "slug": "deepgram",
@@ -595,14 +596,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-14 17:02:14",
-    "updatedAt": "2026-12-14 17:02:14",
-    "lastVerifiedAt": "2026-12-14 17:02:14",
+    "createdAt": "2026-12-15 21:23:47",
+    "updatedAt": "2026-12-15 21:23:47",
+    "lastVerifiedAt": "2026-12-15 21:23:47",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 20,
+    "id": 17,
     "fingerprint": "de9e5266ebe169d92b10c6a1f299d7d7",
     "provider": {
       "slug": "vercel-ai-gateway",
@@ -655,9 +656,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-14 17:02:14",
-    "updatedAt": "2026-12-14 17:02:14",
-    "lastVerifiedAt": "2026-12-14 17:02:14",
+    "createdAt": "2026-12-15 21:23:47",
+    "updatedAt": "2026-12-15 21:23:47",
+    "lastVerifiedAt": "2026-12-15 21:23:47",
     "model": {
       "slug": "claude-sonnet-5",
       "name": "Claude Sonnet 5",
@@ -686,7 +687,7 @@
     }
   },
   {
-    "id": 24,
+    "id": 21,
     "fingerprint": "7c38800a05076daf7fb454f64069193f",
     "provider": {
       "slug": "tencent-hunyuan",
@@ -739,14 +740,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-14 17:02:14",
-    "updatedAt": "2026-12-14 17:02:14",
-    "lastVerifiedAt": "2026-12-14 17:02:14",
+    "createdAt": "2026-12-15 21:23:47",
+    "updatedAt": "2026-12-15 21:23:47",
+    "lastVerifiedAt": "2026-12-15 21:23:47",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 7,
+    "id": 6,
     "fingerprint": "a27230c4dacd3dbd23a5a12f814834d0",
     "provider": {
       "slug": "deepseek",
@@ -796,17 +797,17 @@
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -73,
+    "daysLeft": -74,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-14 17:02:14",
-    "updatedAt": "2026-12-14 17:02:14",
-    "lastVerifiedAt": "2026-12-14 17:02:14",
+    "createdAt": "2026-12-15 21:23:47",
+    "updatedAt": "2026-12-15 21:23:47",
+    "lastVerifiedAt": "2026-12-15 21:23:47",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 6,
+    "id": 5,
     "fingerprint": "e3bdf18dd47ebd24eb86996670e9cb13",
     "provider": {
       "slug": "deepseek",
@@ -856,17 +857,17 @@
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -48,
+    "daysLeft": -49,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-14 17:02:14",
-    "updatedAt": "2026-12-14 17:02:14",
-    "lastVerifiedAt": "2026-12-14 17:02:14",
+    "createdAt": "2026-12-15 21:23:47",
+    "updatedAt": "2026-12-15 21:23:47",
+    "lastVerifiedAt": "2026-12-15 21:23:47",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 5,
+    "id": 3,
     "fingerprint": "96ac4c2949e0a73dfb43ad7352d67489",
     "provider": {
       "slug": "zhipu",
@@ -916,12 +917,12 @@
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -1,
+    "daysLeft": -2,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-14 17:02:14",
-    "updatedAt": "2026-12-14 17:02:14",
-    "lastVerifiedAt": "2026-12-14 17:02:14",
+    "createdAt": "2026-12-15 21:23:47",
+    "updatedAt": "2026-12-15 21:23:47",
+    "lastVerifiedAt": "2026-12-15 21:23:47",
     "model": {
       "slug": "cogvideox-5",
       "name": "CogVideoX 5",
