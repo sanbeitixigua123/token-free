@@ -3,12 +3,12 @@
     {
       "value": "free_credit",
       "label": "免费额度",
-      "count": 9
+      "count": 8
     },
     {
       "value": "trial",
       "label": "免费试用",
-      "count": 4
+      "count": 5
     },
     {
       "value": "student",
@@ -25,11 +25,16 @@
     {
       "value": "new_user",
       "label": "新用户",
-      "count": 6
+      "count": 5
     },
     {
       "value": "student",
       "label": "学生",
+      "count": 1
+    },
+    {
+      "value": "startup",
+      "label": "初创团队",
       "count": 1
     },
     {
@@ -40,7 +45,7 @@
     {
       "value": "verified",
       "label": "需实名/绑卡",
-      "count": 2
+      "count": 1
     }
   ],
   "statuses": [
@@ -74,14 +79,14 @@
       "count": 4
     },
     {
-      "value": "alibaba-qwen",
-      "label": "阿里通义千问",
+      "value": "deepseek",
+      "label": "DeepSeek",
       "count": 3
     },
     {
-      "value": "deepseek",
-      "label": "DeepSeek",
-      "count": 2
+      "value": "alibaba-qwen",
+      "label": "阿里通义千问",
+      "count": 3
     },
     {
       "value": "vercel-ai-gateway",
@@ -97,28 +102,23 @@
       "value": "baidu-ernie",
       "label": "百度文心",
       "count": 1
-    },
-    {
-      "value": "tencent-hunyuan",
-      "label": "腾讯混元",
-      "count": 1
     }
   ],
   "capabilities": [
     {
       "value": "text-generation",
       "label": "文本生成",
-      "count": 3
+      "count": 4
     },
     {
       "value": "code-generation",
       "label": "代码生成",
-      "count": 3
+      "count": 4
     },
     {
       "value": "video-generation",
       "label": "视频生成",
-      "count": 2
+      "count": 1
     }
   ],
   "sorts": [

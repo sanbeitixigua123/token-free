@@ -14,6 +14,20 @@
     "activeCount": 3
   },
   {
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "nameEn": "DeepSeek",
+    "country": "CN",
+    "website": "https://www.deepseek.com",
+    "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "announcementUrl": "https://api-docs.deepseek.com/news",
+    "color": "#4D6BFE",
+    "cnAccessible": true,
+    "tier": 1,
+    "activityCount": 3,
+    "activeCount": 1
+  },
+  {
     "slug": "alibaba-qwen",
     "name": "阿里通义千问",
     "nameEn": "Alibaba Qwen",
@@ -26,20 +40,6 @@
     "tier": 1,
     "activityCount": 3,
     "activeCount": 3
-  },
-  {
-    "slug": "deepseek",
-    "name": "DeepSeek",
-    "nameEn": "DeepSeek",
-    "country": "CN",
-    "website": "https://www.deepseek.com",
-    "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
-    "announcementUrl": "https://api-docs.deepseek.com/news",
-    "color": "#4D6BFE",
-    "cnAccessible": true,
-    "tier": 1,
-    "activityCount": 2,
-    "activeCount": 0
   },
   {
     "slug": "vercel-ai-gateway",
@@ -322,20 +322,6 @@
     "activeCount": 1
   },
   {
-    "slug": "tencent-hunyuan",
-    "name": "腾讯混元",
-    "nameEn": "Tencent Hunyuan",
-    "country": "CN",
-    "website": "https://hunyuan.tencent.com",
-    "pricingUrl": "https://cloud.tencent.com/document/product/1729/97731",
-    "announcementUrl": null,
-    "color": "#0052D9",
-    "cnAccessible": true,
-    "tier": 2,
-    "activityCount": 1,
-    "activeCount": 1
-  },
-  {
     "slug": "amd-radeon-cloud",
     "name": "AMD Radeon Cloud",
     "nameEn": "AMD Radeon Cloud Token Factory",
@@ -567,6 +553,20 @@
     "website": "https://copilot.tencent.com",
     "pricingUrl": "https://copilot.tencent.com/",
     "announcementUrl": "https://cloud.tencent.com/developer/",
+    "color": "#0052D9",
+    "cnAccessible": true,
+    "tier": 2,
+    "activityCount": 0,
+    "activeCount": 1
+  },
+  {
+    "slug": "tencent-hunyuan",
+    "name": "腾讯混元",
+    "nameEn": "Tencent Hunyuan",
+    "country": "CN",
+    "website": "https://hunyuan.tencent.com",
+    "pricingUrl": "https://cloud.tencent.com/document/product/1729/97731",
+    "announcementUrl": null,
     "color": "#0052D9",
     "cnAccessible": true,
     "tier": 2,
