@@ -3,7 +3,7 @@
     {
       "value": "free_credit",
       "label": "免费额度",
-      "count": 8
+      "count": 10
     },
     {
       "value": "trial",
@@ -20,21 +20,16 @@
     {
       "value": "all",
       "label": "所有人",
-      "count": 7
+      "count": 9
     },
     {
       "value": "new_user",
       "label": "新用户",
-      "count": 5
+      "count": 6
     },
     {
       "value": "student",
       "label": "学生",
-      "count": 1
-    },
-    {
-      "value": "startup",
-      "label": "初创团队",
       "count": 1
     },
     {
@@ -52,7 +47,7 @@
     {
       "value": "active",
       "label": "进行中",
-      "count": 11
+      "count": 13
     },
     {
       "value": "ended",
@@ -64,7 +59,7 @@
     {
       "value": "CN",
       "label": "国内",
-      "count": 11
+      "count": 13
     },
     {
       "value": "GLOBAL",
@@ -76,12 +71,12 @@
     {
       "value": "zhipu",
       "label": "智谱 AI",
-      "count": 4
+      "count": 5
     },
     {
       "value": "deepseek",
       "label": "DeepSeek",
-      "count": 3
+      "count": 4
     },
     {
       "value": "alibaba-qwen",
