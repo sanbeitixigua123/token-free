@@ -3,12 +3,12 @@
     {
       "value": "free_credit",
       "label": "免费额度",
-      "count": 10
+      "count": 9
     },
     {
       "value": "trial",
       "label": "免费试用",
-      "count": 5
+      "count": 4
     },
     {
       "value": "student",
@@ -20,12 +20,12 @@
     {
       "value": "all",
       "label": "所有人",
-      "count": 9
+      "count": 8
     },
     {
       "value": "new_user",
       "label": "新用户",
-      "count": 6
+      "count": 5
     },
     {
       "value": "student",
@@ -40,14 +40,14 @@
     {
       "value": "verified",
       "label": "需实名/绑卡",
-      "count": 1
+      "count": 2
     }
   ],
   "statuses": [
     {
       "value": "active",
       "label": "进行中",
-      "count": 13
+      "count": 11
     },
     {
       "value": "ended",
@@ -59,7 +59,7 @@
     {
       "value": "CN",
       "label": "国内",
-      "count": 13
+      "count": 11
     },
     {
       "value": "GLOBAL",
@@ -69,14 +69,14 @@
   ],
   "providers": [
     {
-      "value": "zhipu",
-      "label": "智谱 AI",
-      "count": 5
-    },
-    {
       "value": "deepseek",
       "label": "DeepSeek",
-      "count": 4
+      "count": 3
+    },
+    {
+      "value": "zhipu",
+      "label": "智谱 AI",
+      "count": 3
     },
     {
       "value": "alibaba-qwen",
@@ -97,23 +97,28 @@
       "value": "baidu-ernie",
       "label": "百度文心",
       "count": 1
+    },
+    {
+      "value": "community",
+      "label": "社区渠道",
+      "count": 1
     }
   ],
   "capabilities": [
     {
       "value": "text-generation",
       "label": "文本生成",
-      "count": 4
+      "count": 2
     },
     {
       "value": "code-generation",
       "label": "代码生成",
-      "count": 4
+      "count": 2
     },
     {
       "value": "video-generation",
       "label": "视频生成",
-      "count": 1
+      "count": 2
     }
   ],
   "sorts": [

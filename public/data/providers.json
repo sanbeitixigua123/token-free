@@ -1,19 +1,5 @@
 [
   {
-    "slug": "zhipu",
-    "name": "智谱 AI",
-    "nameEn": "Zhipu AI",
-    "country": "CN",
-    "website": "https://www.z.ai",
-    "pricingUrl": "https://open.bigmodel.cn/pricing",
-    "announcementUrl": "https://www.z.ai/blog",
-    "color": "#3B5BDB",
-    "cnAccessible": true,
-    "tier": 1,
-    "activityCount": 5,
-    "activeCount": 4
-  },
-  {
     "slug": "deepseek",
     "name": "DeepSeek",
     "nameEn": "DeepSeek",
@@ -24,7 +10,21 @@
     "color": "#4D6BFE",
     "cnAccessible": true,
     "tier": 1,
-    "activityCount": 4,
+    "activityCount": 3,
+    "activeCount": 1
+  },
+  {
+    "slug": "zhipu",
+    "name": "智谱 AI",
+    "nameEn": "Zhipu AI",
+    "country": "CN",
+    "website": "https://www.z.ai",
+    "pricingUrl": "https://open.bigmodel.cn/pricing",
+    "announcementUrl": "https://www.z.ai/blog",
+    "color": "#3B5BDB",
+    "cnAccessible": true,
+    "tier": 1,
+    "activityCount": 3,
     "activeCount": 2
   },
   {
@@ -322,6 +322,20 @@
     "activeCount": 1
   },
   {
+    "slug": "community",
+    "name": "社区渠道",
+    "nameEn": "Community",
+    "country": "CN",
+    "website": "https://linux.do",
+    "pricingUrl": null,
+    "announcementUrl": null,
+    "color": "#8b5cf6",
+    "cnAccessible": true,
+    "tier": 2,
+    "activityCount": 1,
+    "activeCount": 1
+  },
+  {
     "slug": "amd-radeon-cloud",
     "name": "AMD Radeon Cloud",
     "nameEn": "AMD Radeon Cloud Token Factory",
@@ -526,20 +540,6 @@
     "pricingUrl": "https://comate.baidu.com/",
     "announcementUrl": "https://comate.baidu.com/",
     "color": "#2932E1",
-    "cnAccessible": true,
-    "tier": 2,
-    "activityCount": 0,
-    "activeCount": 1
-  },
-  {
-    "slug": "community",
-    "name": "社区渠道",
-    "nameEn": "Community",
-    "country": "CN",
-    "website": "https://linux.do",
-    "pricingUrl": null,
-    "announcementUrl": null,
-    "color": "#8b5cf6",
     "cnAccessible": true,
     "tier": 2,
     "activityCount": 0,
