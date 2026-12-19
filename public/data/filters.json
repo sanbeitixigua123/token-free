@@ -20,7 +20,7 @@
     {
       "value": "all",
       "label": "所有人",
-      "count": 8
+      "count": 7
     },
     {
       "value": "new_user",
@@ -30,6 +30,11 @@
     {
       "value": "student",
       "label": "学生",
+      "count": 1
+    },
+    {
+      "value": "open_source",
+      "label": "开源项目",
       "count": 1
     },
     {
@@ -69,23 +74,23 @@
   ],
   "providers": [
     {
+      "value": "zhipu",
+      "label": "智谱 AI",
+      "count": 4
+    },
+    {
       "value": "deepseek",
       "label": "DeepSeek",
       "count": 3
     },
     {
-      "value": "zhipu",
-      "label": "智谱 AI",
-      "count": 3
+      "value": "vercel-ai-gateway",
+      "label": "Vercel AI Gateway",
+      "count": 2
     },
     {
       "value": "alibaba-qwen",
       "label": "阿里通义千问",
-      "count": 3
-    },
-    {
-      "value": "vercel-ai-gateway",
-      "label": "Vercel AI Gateway",
       "count": 2
     },
     {
@@ -118,7 +123,7 @@
     {
       "value": "video-generation",
       "label": "视频生成",
-      "count": 2
+      "count": 3
     }
   ],
   "sorts": [

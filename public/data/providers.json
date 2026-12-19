@@ -1,5 +1,19 @@
 [
   {
+    "slug": "zhipu",
+    "name": "智谱 AI",
+    "nameEn": "Zhipu AI",
+    "country": "CN",
+    "website": "https://www.z.ai",
+    "pricingUrl": "https://open.bigmodel.cn/pricing",
+    "announcementUrl": "https://www.z.ai/blog",
+    "color": "#3B5BDB",
+    "cnAccessible": true,
+    "tier": 1,
+    "activityCount": 4,
+    "activeCount": 3
+  },
+  {
     "slug": "deepseek",
     "name": "DeepSeek",
     "nameEn": "DeepSeek",
@@ -14,17 +28,17 @@
     "activeCount": 1
   },
   {
-    "slug": "zhipu",
-    "name": "智谱 AI",
-    "nameEn": "Zhipu AI",
-    "country": "CN",
-    "website": "https://www.z.ai",
-    "pricingUrl": "https://open.bigmodel.cn/pricing",
-    "announcementUrl": "https://www.z.ai/blog",
-    "color": "#3B5BDB",
-    "cnAccessible": true,
+    "slug": "vercel-ai-gateway",
+    "name": "Vercel AI Gateway",
+    "nameEn": "Vercel AI Gateway",
+    "country": "US",
+    "website": "https://vercel.com/ai",
+    "pricingUrl": "https://vercel.com/docs/ai-gateway/pricing",
+    "announcementUrl": null,
+    "color": "#000000",
+    "cnAccessible": false,
     "tier": 1,
-    "activityCount": 3,
+    "activityCount": 2,
     "activeCount": 2
   },
   {
@@ -37,20 +51,6 @@
     "announcementUrl": null,
     "color": "#615CED",
     "cnAccessible": true,
-    "tier": 1,
-    "activityCount": 3,
-    "activeCount": 3
-  },
-  {
-    "slug": "vercel-ai-gateway",
-    "name": "Vercel AI Gateway",
-    "nameEn": "Vercel AI Gateway",
-    "country": "US",
-    "website": "https://vercel.com/ai",
-    "pricingUrl": "https://vercel.com/docs/ai-gateway/pricing",
-    "announcementUrl": null,
-    "color": "#000000",
-    "cnAccessible": false,
     "tier": 1,
     "activityCount": 2,
     "activeCount": 2
