@@ -1,6 +1,6 @@
 [
   {
-    "id": 1,
+    "id": 2,
     "fingerprint": "1c5a9f8dc903812acd61b92556ec039c",
     "provider": {
       "slug": "zhipu",
@@ -50,12 +50,12 @@
     "reviewStatus": "auto_ok",
     "status": "active",
     "statusLabel": "NEW",
-    "daysLeft": 2,
+    "daysLeft": 1,
     "endingSoon": true,
     "isNew": true,
-    "createdAt": "2026-12-19 07:37:20",
-    "updatedAt": "2026-12-19 07:37:20",
-    "lastVerifiedAt": "2026-12-19 07:37:20",
+    "createdAt": "2026-12-20 07:46:21",
+    "updatedAt": "2026-12-20 07:46:21",
+    "lastVerifiedAt": "2026-12-20 07:46:21",
     "model": {
       "slug": "cogvideox-5",
       "name": "CogVideoX 5",
@@ -83,68 +83,8 @@
     }
   },
   {
-    "id": 31,
-    "fingerprint": "adc447d13cc60a8462acbd6483474bd4",
-    "provider": {
-      "slug": "community",
-      "name": "社区渠道",
-      "nameEn": "Community",
-      "country": "CN",
-      "website": "https://linux.do",
-      "color": "#8b5cf6",
-      "cnAccessible": true
-    },
-    "title": "做了个 2027 运势推演，给大家试用一下 [送 2027 积分]",
-    "hook": null,
-    "howToClaim": null,
-    "caveat": null,
-    "feedback": {
-      "useful": 0,
-      "dead": 0
-    },
-    "summary": "tianjiyao • 48 分钟前 • 最后回复来自 LevenKing520 [开源] 不装 569MB QEMU 虚拟机，用 19MB 轻量工作台实现 Claude 隔离 + 浏览器内核真实防漏实测",
-    "category": "trial",
-    "categoryLabel": "免费试用",
-    "benefit": {
-      "kind": "count",
-      "amount": 2027,
-      "unit": "count",
-      "unitLabel": "个",
-      "text": "送 2027 积分]",
-      "display": "送 2027 积分]"
-    },
-    "audience": [
-      "open_source"
-    ],
-    "audienceLabels": [
-      "开源项目"
-    ],
-    "audienceNote": "开源",
-    "region": "CN",
-    "requiresCard": false,
-    "requiresVerification": null,
-    "startDate": null,
-    "endDate": null,
-    "isRecurring": null,
-    "claimUrl": "https://www.v2ex.com/t/1265678",
-    "sourceUrl": "https://www.v2ex.com/go/share",
-    "sourceExcerpt": "做了个 2027 运势推演，给大家试用一下 [送 2027 积分]\n \n tianjiyao • 48 分钟前 • 最后回复来自 LevenKing520\n5\n[开源] 不装 569MB QEMU 虚拟机，用 19MB 轻量工作台实现 Claude 隔离 + 浏览器内核真实防漏实测\n \n jianhong180 • 18 小时 43 分钟前\n缓解提笔忘字\n \n weis • 9 小时 48 分钟前 • 最后回复来自 zsqduke\n24",
-    "confidence": 1,
-    "reviewStatus": "auto_ok",
-    "status": "active",
-    "statusLabel": "NEW",
-    "daysLeft": null,
-    "endingSoon": false,
-    "isNew": true,
-    "createdAt": "2026-12-19 07:37:20",
-    "updatedAt": "2026-12-19 07:37:20",
-    "lastVerifiedAt": "2026-12-19 07:37:20",
-    "model": null,
-    "endpoint": null
-  },
-  {
-    "id": 4,
-    "fingerprint": "6d533ee880afafd9ca9dafed4d99eed5",
+    "id": 5,
+    "fingerprint": "b21fc69c59c9f44b3fd1c1d6ce4153ed",
     "provider": {
       "slug": "zhipu",
       "name": "智谱 AI",
@@ -154,7 +94,7 @@
       "color": "#3B5BDB",
       "cnAccessible": true
     },
-    "title": "上新活动 - 智谱ai开放文档",
+    "title": "ZCode 3 亿免费 Tokens 还有吗？Global Build 入口与新手额度 | AI 优惠雷达",
     "hook": null,
     "howToClaim": null,
     "caveat": null,
@@ -163,32 +103,30 @@
       "dead": 0
     },
     "summary": null,
-    "category": "free_credit",
-    "categoryLabel": "免费额度",
+    "category": "trial",
+    "categoryLabel": "免费试用",
     "benefit": {
       "kind": "token",
-      "amount": 20000000,
+      "amount": 300000000,
       "unit": "token",
       "unitLabel": "tokens",
-      "text": "2000 万 GLM-4.5-Air Token",
-      "display": "2000 万 tokens"
+      "text": "3 亿 GLM-5.3-Flash Token",
+      "display": "3 亿 tokens"
     },
     "audience": [
-      "new_user",
-      "verified"
+      "new_user"
     ],
     "audienceLabels": [
-      "新用户",
-      "需实名/绑卡"
+      "新用户"
     ],
-    "audienceNote": "新用户、实名",
+    "audienceNote": "新用户",
     "region": "CN",
     "requiresCard": false,
-    "requiresVerification": "identity",
+    "requiresVerification": null,
     "startDate": null,
     "endDate": null,
     "isRecurring": null,
-    "claimUrl": "https://docs.bigmodel.cn/cn/update/promotion",
+    "claimUrl": "https://www.aipromonow.com/promos/zcode-global-build-glm53-flash-3e8-oct27-2026",
     "sourceUrl": null,
     "sourceExcerpt": null,
     "confidence": 0.95,
@@ -198,26 +136,27 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-19 07:37:20",
-    "updatedAt": "2026-12-19 07:37:20",
-    "lastVerifiedAt": "2026-12-19 07:37:20",
+    "createdAt": "2026-12-20 07:46:21",
+    "updatedAt": "2026-12-20 07:46:21",
+    "lastVerifiedAt": "2026-12-20 15:47:12",
     "model": {
-      "slug": "cogvideox-5",
-      "name": "CogVideoX 5",
-      "capability": "video-generation",
-      "capabilityLabel": "视频生成",
+      "slug": "glm-5-3-flash",
+      "name": "GLM-5.3-Flash",
+      "capability": "code-generation",
+      "capabilityLabel": "代码生成",
       "capabilities": [
-        "video-generation"
+        "code-generation",
+        "text-generation"
       ],
-      "contextWindow": null
+      "contextWindow": 1000000
     },
     "endpoint": {
-      "slug": "zhipu--cogvideox-5",
-      "quotaKind": "free_tier",
-      "quotaKindLabel": "免费档位",
+      "slug": "zhipu--glm-5-3-flash",
+      "quotaKind": "credits",
+      "quotaKindLabel": "赠送额度",
       "quotaRpm": null,
       "quotaRpd": null,
-      "quotaText": "CogVideoX 开源模型可在智谱开放平台免费试用",
+      "quotaText": "官方开放平台新用户赠送额度",
       "apiBase": "https://open.bigmodel.cn/api/paas/v4",
       "score": null,
       "requiresCard": false,
@@ -228,7 +167,7 @@
     }
   },
   {
-    "id": 2,
+    "id": 1,
     "fingerprint": "df9da6d5f9c9679259322c71905fc4a4",
     "provider": {
       "slug": "zhipu",
@@ -283,9 +222,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-19 07:37:20",
-    "updatedAt": "2026-12-19 07:37:20",
-    "lastVerifiedAt": "2026-12-19 15:37:33",
+    "createdAt": "2026-12-20 07:46:21",
+    "updatedAt": "2026-12-20 07:46:21",
+    "lastVerifiedAt": "2026-12-20 15:47:11",
     "model": {
       "slug": "glm-5-3-flash",
       "name": "GLM-5.3-Flash",
@@ -314,7 +253,7 @@
     }
   },
   {
-    "id": 22,
+    "id": 24,
     "fingerprint": "9d020a9f934ba9b7774f84dbe6eb9cd2",
     "provider": {
       "slug": "baidu-ernie",
@@ -369,14 +308,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-19 07:37:20",
-    "updatedAt": "2026-12-19 07:37:20",
-    "lastVerifiedAt": "2026-12-19 07:37:20",
+    "createdAt": "2026-12-20 07:46:21",
+    "updatedAt": "2026-12-20 07:46:21",
+    "lastVerifiedAt": "2026-12-20 07:46:21",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 18,
+    "id": 20,
     "fingerprint": "427c780bfc70cb421f9f7beea02e74e0",
     "provider": {
       "slug": "vercel-ai-gateway",
@@ -429,14 +368,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-19 07:37:20",
-    "updatedAt": "2026-12-19 07:37:20",
-    "lastVerifiedAt": "2026-12-19 07:37:20",
+    "createdAt": "2026-12-20 07:46:21",
+    "updatedAt": "2026-12-20 07:46:21",
+    "lastVerifiedAt": "2026-12-20 07:46:21",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 9,
+    "id": 11,
     "fingerprint": "3d3f05c87c03e16403ed70f2ea901bc6",
     "provider": {
       "slug": "alibaba-qwen",
@@ -482,14 +421,134 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-19 07:37:20",
-    "updatedAt": "2026-12-19 07:37:20",
-    "lastVerifiedAt": "2026-12-19 07:37:20",
+    "createdAt": "2026-12-20 07:46:21",
+    "updatedAt": "2026-12-20 07:46:21",
+    "lastVerifiedAt": "2026-12-20 07:46:21",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 10,
+    "id": 33,
+    "fingerprint": "adc447d13cc60a8462acbd6483474bd4",
+    "provider": {
+      "slug": "community",
+      "name": "社区渠道",
+      "nameEn": "Community",
+      "country": "CN",
+      "website": "https://linux.do",
+      "color": "#8b5cf6",
+      "cnAccessible": true
+    },
+    "title": "做了个 2027 运势推演，给大家试用一下 [送 2027 积分]",
+    "hook": null,
+    "howToClaim": null,
+    "caveat": null,
+    "feedback": {
+      "useful": 0,
+      "dead": 0
+    },
+    "summary": "tianjiyao • 17 小时 36 分钟前 • 最后回复来自 tianjiyao 看了别人发了鱼缸，我也想发一个",
+    "category": "trial",
+    "categoryLabel": "免费试用",
+    "benefit": {
+      "kind": "count",
+      "amount": 2027,
+      "unit": "count",
+      "unitLabel": "个",
+      "text": "送 2027 积分]",
+      "display": "送 2027 积分]"
+    },
+    "audience": [
+      "all"
+    ],
+    "audienceLabels": [
+      "所有人"
+    ],
+    "audienceNote": null,
+    "region": "CN",
+    "requiresCard": false,
+    "requiresVerification": null,
+    "startDate": null,
+    "endDate": null,
+    "isRecurring": null,
+    "claimUrl": "https://www.v2ex.com/t/1265678",
+    "sourceUrl": "https://www.v2ex.com/go/share",
+    "sourceExcerpt": "做了个 2027 运势推演，给大家试用一下 [送 2027 积分]\n \n tianjiyao • 17 小时 36 分钟前 • 最后回复来自 tianjiyao\n8\n看了别人发了鱼缸，我也想发一个\n \n cczvip • 17 小时 3 分钟前 • 最后回复来自 cczvip\n6\n感慨一下，AI 真的为我打开了很多扇窗\n \n babeson • 1 天前 • 最后回复来自 razios",
+    "confidence": 0.88,
+    "reviewStatus": "auto_ok",
+    "status": "active",
+    "statusLabel": "NEW",
+    "daysLeft": null,
+    "endingSoon": false,
+    "isNew": true,
+    "createdAt": "2026-12-20 07:46:21",
+    "updatedAt": "2026-12-20 07:46:21",
+    "lastVerifiedAt": "2026-12-20 07:46:21",
+    "model": null,
+    "endpoint": null
+  },
+  {
+    "id": 13,
+    "fingerprint": "d58ede079dda82a997d125a965420adb",
+    "provider": {
+      "slug": "alibaba-qwen",
+      "name": "阿里通义千问",
+      "nameEn": "Alibaba Qwen",
+      "country": "CN",
+      "website": "https://tongyi.aliyun.com",
+      "color": "#615CED",
+      "cnAccessible": true
+    },
+    "title": "新人免费额度 - 阿里云百炼",
+    "hook": null,
+    "howToClaim": null,
+    "caveat": null,
+    "feedback": {
+      "useful": 0,
+      "dead": 0
+    },
+    "summary": null,
+    "category": "free_credit",
+    "categoryLabel": "免费额度",
+    "benefit": {
+      "kind": "token",
+      "amount": 1000000,
+      "unit": "token",
+      "unitLabel": "tokens",
+      "text": "100万Token",
+      "display": "100 万 tokens"
+    },
+    "audience": [
+      "all"
+    ],
+    "audienceLabels": [
+      "所有人"
+    ],
+    "audienceNote": null,
+    "region": "CN",
+    "requiresCard": false,
+    "requiresVerification": null,
+    "startDate": null,
+    "endDate": null,
+    "isRecurring": null,
+    "claimUrl": "https://docs.bailian.console.aliyun.com/zh/model-studio/new-free-quota",
+    "sourceUrl": null,
+    "sourceExcerpt": null,
+    "confidence": 0.83,
+    "reviewStatus": "auto_ok",
+    "status": "active",
+    "statusLabel": "NEW",
+    "daysLeft": null,
+    "endingSoon": false,
+    "isNew": true,
+    "createdAt": "2026-12-20 07:46:21",
+    "updatedAt": "2026-12-20 07:46:21",
+    "lastVerifiedAt": "2026-12-20 07:46:21",
+    "model": null,
+    "endpoint": null
+  },
+  {
+    "id": 12,
     "fingerprint": "27e2f4f7f8b2754f34f6c73bd78d5176",
     "provider": {
       "slug": "alibaba-qwen",
@@ -535,9 +594,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-19 07:37:20",
-    "updatedAt": "2026-12-19 07:37:20",
-    "lastVerifiedAt": "2026-12-19 07:37:20",
+    "createdAt": "2026-12-20 07:46:21",
+    "updatedAt": "2026-12-20 07:46:21",
+    "lastVerifiedAt": "2026-12-20 15:47:20",
     "model": null,
     "endpoint": null
   },
@@ -595,14 +654,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-19 07:37:20",
-    "updatedAt": "2026-12-19 07:37:20",
-    "lastVerifiedAt": "2026-12-19 07:37:20",
+    "createdAt": "2026-12-20 07:46:21",
+    "updatedAt": "2026-12-20 07:46:21",
+    "lastVerifiedAt": "2026-12-20 07:46:21",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 26,
+    "id": 28,
     "fingerprint": "81e1489a01cb9b1cd4e93df16dc89c7e",
     "provider": {
       "slug": "deepgram",
@@ -655,14 +714,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-19 07:37:20",
-    "updatedAt": "2026-12-19 07:37:20",
-    "lastVerifiedAt": "2026-12-19 07:37:20",
+    "createdAt": "2026-12-20 07:46:21",
+    "updatedAt": "2026-12-20 07:46:21",
+    "lastVerifiedAt": "2026-12-20 07:46:21",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 19,
+    "id": 21,
     "fingerprint": "de9e5266ebe169d92b10c6a1f299d7d7",
     "provider": {
       "slug": "vercel-ai-gateway",
@@ -715,9 +774,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-19 07:37:20",
-    "updatedAt": "2026-12-19 07:37:20",
-    "lastVerifiedAt": "2026-12-19 07:37:20",
+    "createdAt": "2026-12-20 07:46:21",
+    "updatedAt": "2026-12-20 07:46:21",
+    "lastVerifiedAt": "2026-12-20 07:46:21",
     "model": {
       "slug": "claude-sonnet-5",
       "name": "Claude Sonnet 5",
@@ -746,7 +805,7 @@
     }
   },
   {
-    "id": 7,
+    "id": 9,
     "fingerprint": "a27230c4dacd3dbd23a5a12f814834d0",
     "provider": {
       "slug": "deepseek",
@@ -796,17 +855,17 @@
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -77,
+    "daysLeft": -78,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-19 07:37:20",
-    "updatedAt": "2026-12-19 07:37:20",
-    "lastVerifiedAt": "2026-12-19 07:37:20",
+    "createdAt": "2026-12-20 07:46:21",
+    "updatedAt": "2026-12-20 07:46:21",
+    "lastVerifiedAt": "2026-12-20 07:46:21",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 5,
+    "id": 7,
     "fingerprint": "e3bdf18dd47ebd24eb86996670e9cb13",
     "provider": {
       "slug": "deepseek",
@@ -856,12 +915,12 @@
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -52,
+    "daysLeft": -53,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-19 07:37:20",
-    "updatedAt": "2026-12-19 07:37:20",
-    "lastVerifiedAt": "2026-12-19 07:37:20",
+    "createdAt": "2026-12-20 07:46:21",
+    "updatedAt": "2026-12-20 07:46:21",
+    "lastVerifiedAt": "2026-12-20 07:46:21",
     "model": null,
     "endpoint": null
   },
@@ -916,12 +975,12 @@
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -5,
+    "daysLeft": -6,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-19 07:37:20",
-    "updatedAt": "2026-12-19 07:37:20",
-    "lastVerifiedAt": "2026-12-19 07:37:20",
+    "createdAt": "2026-12-20 07:46:21",
+    "updatedAt": "2026-12-20 07:46:21",
+    "lastVerifiedAt": "2026-12-20 07:46:21",
     "model": {
       "slug": "cogvideox-5",
       "name": "CogVideoX 5",

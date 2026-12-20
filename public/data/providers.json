@@ -28,20 +28,6 @@
     "activeCount": 1
   },
   {
-    "slug": "vercel-ai-gateway",
-    "name": "Vercel AI Gateway",
-    "nameEn": "Vercel AI Gateway",
-    "country": "US",
-    "website": "https://vercel.com/ai",
-    "pricingUrl": "https://vercel.com/docs/ai-gateway/pricing",
-    "announcementUrl": null,
-    "color": "#000000",
-    "cnAccessible": false,
-    "tier": 1,
-    "activityCount": 2,
-    "activeCount": 2
-  },
-  {
     "slug": "alibaba-qwen",
     "name": "阿里通义千问",
     "nameEn": "Alibaba Qwen",
@@ -51,6 +37,20 @@
     "announcementUrl": null,
     "color": "#615CED",
     "cnAccessible": true,
+    "tier": 1,
+    "activityCount": 3,
+    "activeCount": 3
+  },
+  {
+    "slug": "vercel-ai-gateway",
+    "name": "Vercel AI Gateway",
+    "nameEn": "Vercel AI Gateway",
+    "country": "US",
+    "website": "https://vercel.com/ai",
+    "pricingUrl": "https://vercel.com/docs/ai-gateway/pricing",
+    "announcementUrl": null,
+    "color": "#000000",
+    "cnAccessible": false,
     "tier": 1,
     "activityCount": 2,
     "activeCount": 2
