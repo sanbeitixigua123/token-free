@@ -11,21 +11,7 @@
     "cnAccessible": true,
     "tier": 1,
     "activityCount": 4,
-    "activeCount": 3
-  },
-  {
-    "slug": "deepseek",
-    "name": "DeepSeek",
-    "nameEn": "DeepSeek",
-    "country": "CN",
-    "website": "https://www.deepseek.com",
-    "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
-    "announcementUrl": "https://api-docs.deepseek.com/news",
-    "color": "#4D6BFE",
-    "cnAccessible": true,
-    "tier": 1,
-    "activityCount": 3,
-    "activeCount": 1
+    "activeCount": 4
   },
   {
     "slug": "alibaba-qwen",
@@ -40,6 +26,20 @@
     "tier": 1,
     "activityCount": 3,
     "activeCount": 3
+  },
+  {
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "nameEn": "DeepSeek",
+    "country": "CN",
+    "website": "https://www.deepseek.com",
+    "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "announcementUrl": "https://api-docs.deepseek.com/news",
+    "color": "#4D6BFE",
+    "cnAccessible": true,
+    "tier": 1,
+    "activityCount": 2,
+    "activeCount": 1
   },
   {
     "slug": "vercel-ai-gateway",

@@ -1,5 +1,88 @@
 [
   {
+    "id": 1,
+    "fingerprint": "a1c32f019674376ed46a44fdb7c72cc0",
+    "provider": {
+      "slug": "zhipu",
+      "name": "智谱 AI",
+      "nameEn": "Zhipu AI",
+      "country": "CN",
+      "website": "https://www.z.ai",
+      "color": "#3B5BDB",
+      "cnAccessible": true
+    },
+    "title": "智谱 ZCode 周末免费领 1 亿 GLM-5.4 Tokens（12-18 至 12-21）",
+    "hook": null,
+    "howToClaim": null,
+    "caveat": null,
+    "feedback": {
+      "useful": 0,
+      "dead": 0
+    },
+    "summary": null,
+    "category": "free_credit",
+    "categoryLabel": "免费额度",
+    "benefit": {
+      "kind": "token",
+      "amount": 100000000,
+      "unit": "token",
+      "unitLabel": "tokens",
+      "text": "1 亿 GLM-5.4 Token",
+      "display": "1 亿 tokens"
+    },
+    "audience": [
+      "all"
+    ],
+    "audienceLabels": [
+      "所有人"
+    ],
+    "audienceNote": null,
+    "region": "CN",
+    "requiresCard": false,
+    "requiresVerification": null,
+    "startDate": "2026-12-18",
+    "endDate": "2026-12-21",
+    "isRecurring": null,
+    "claimUrl": "https://saibodan.com/deals/zcode-glm54-weekend-100m",
+    "sourceUrl": null,
+    "sourceExcerpt": null,
+    "confidence": 1,
+    "reviewStatus": "auto_ok",
+    "status": "active",
+    "statusLabel": "NEW",
+    "daysLeft": 0,
+    "endingSoon": true,
+    "isNew": true,
+    "createdAt": "2026-12-21 08:36:48",
+    "updatedAt": "2026-12-21 08:36:48",
+    "lastVerifiedAt": "2026-12-21 08:36:48",
+    "model": {
+      "slug": "cogvideox-5",
+      "name": "CogVideoX 5",
+      "capability": "video-generation",
+      "capabilityLabel": "视频生成",
+      "capabilities": [
+        "video-generation"
+      ],
+      "contextWindow": null
+    },
+    "endpoint": {
+      "slug": "zhipu--cogvideox-5",
+      "quotaKind": "free_tier",
+      "quotaKindLabel": "免费档位",
+      "quotaRpm": null,
+      "quotaRpd": null,
+      "quotaText": "CogVideoX 开源模型可在智谱开放平台免费试用",
+      "apiBase": "https://open.bigmodel.cn/api/paas/v4",
+      "score": null,
+      "requiresCard": false,
+      "cnAccessible": true,
+      "openaiCompatible": true,
+      "claimUrl": "https://open.bigmodel.cn",
+      "docsUrl": "https://z.ai"
+    }
+  },
+  {
     "id": 2,
     "fingerprint": "1c5a9f8dc903812acd61b92556ec039c",
     "provider": {
@@ -50,12 +133,12 @@
     "reviewStatus": "auto_ok",
     "status": "active",
     "statusLabel": "NEW",
-    "daysLeft": 1,
+    "daysLeft": 0,
     "endingSoon": true,
     "isNew": true,
-    "createdAt": "2026-12-20 07:46:21",
-    "updatedAt": "2026-12-20 07:46:21",
-    "lastVerifiedAt": "2026-12-20 07:46:21",
+    "createdAt": "2026-12-21 08:36:48",
+    "updatedAt": "2026-12-21 08:36:48",
+    "lastVerifiedAt": "2026-12-21 08:36:48",
     "model": {
       "slug": "cogvideox-5",
       "name": "CogVideoX 5",
@@ -83,8 +166,8 @@
     }
   },
   {
-    "id": 5,
-    "fingerprint": "b21fc69c59c9f44b3fd1c1d6ce4153ed",
+    "id": 4,
+    "fingerprint": "6d533ee880afafd9ca9dafed4d99eed5",
     "provider": {
       "slug": "zhipu",
       "name": "智谱 AI",
@@ -94,7 +177,7 @@
       "color": "#3B5BDB",
       "cnAccessible": true
     },
-    "title": "ZCode 3 亿免费 Tokens 还有吗？Global Build 入口与新手额度 | AI 优惠雷达",
+    "title": "上新活动 - 智谱ai开放文档",
     "hook": null,
     "howToClaim": null,
     "caveat": null,
@@ -103,30 +186,32 @@
       "dead": 0
     },
     "summary": null,
-    "category": "trial",
-    "categoryLabel": "免费试用",
+    "category": "free_credit",
+    "categoryLabel": "免费额度",
     "benefit": {
       "kind": "token",
-      "amount": 300000000,
+      "amount": 20000000,
       "unit": "token",
       "unitLabel": "tokens",
-      "text": "3 亿 GLM-5.3-Flash Token",
-      "display": "3 亿 tokens"
+      "text": "2000 万 GLM-4.5-Air Token",
+      "display": "2000 万 tokens"
     },
     "audience": [
-      "new_user"
+      "new_user",
+      "verified"
     ],
     "audienceLabels": [
-      "新用户"
+      "新用户",
+      "需实名/绑卡"
     ],
-    "audienceNote": "新用户",
+    "audienceNote": "新用户、实名",
     "region": "CN",
     "requiresCard": false,
-    "requiresVerification": null,
+    "requiresVerification": "identity",
     "startDate": null,
     "endDate": null,
     "isRecurring": null,
-    "claimUrl": "https://www.aipromonow.com/promos/zcode-global-build-glm53-flash-3e8-oct27-2026",
+    "claimUrl": "https://docs.bigmodel.cn/cn/update/promotion",
     "sourceUrl": null,
     "sourceExcerpt": null,
     "confidence": 0.95,
@@ -136,27 +221,26 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-20 07:46:21",
-    "updatedAt": "2026-12-20 07:46:21",
-    "lastVerifiedAt": "2026-12-20 15:47:12",
+    "createdAt": "2026-12-21 08:36:48",
+    "updatedAt": "2026-12-21 08:36:48",
+    "lastVerifiedAt": "2026-12-21 08:36:48",
     "model": {
-      "slug": "glm-5-3-flash",
-      "name": "GLM-5.3-Flash",
-      "capability": "code-generation",
-      "capabilityLabel": "代码生成",
+      "slug": "cogvideox-5",
+      "name": "CogVideoX 5",
+      "capability": "video-generation",
+      "capabilityLabel": "视频生成",
       "capabilities": [
-        "code-generation",
-        "text-generation"
+        "video-generation"
       ],
-      "contextWindow": 1000000
+      "contextWindow": null
     },
     "endpoint": {
-      "slug": "zhipu--glm-5-3-flash",
-      "quotaKind": "credits",
-      "quotaKindLabel": "赠送额度",
+      "slug": "zhipu--cogvideox-5",
+      "quotaKind": "free_tier",
+      "quotaKindLabel": "免费档位",
       "quotaRpm": null,
       "quotaRpd": null,
-      "quotaText": "官方开放平台新用户赠送额度",
+      "quotaText": "CogVideoX 开源模型可在智谱开放平台免费试用",
       "apiBase": "https://open.bigmodel.cn/api/paas/v4",
       "score": null,
       "requiresCard": false,
@@ -167,7 +251,7 @@
     }
   },
   {
-    "id": 1,
+    "id": 3,
     "fingerprint": "df9da6d5f9c9679259322c71905fc4a4",
     "provider": {
       "slug": "zhipu",
@@ -222,9 +306,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-20 07:46:21",
-    "updatedAt": "2026-12-20 07:46:21",
-    "lastVerifiedAt": "2026-12-20 15:47:11",
+    "createdAt": "2026-12-21 08:36:48",
+    "updatedAt": "2026-12-21 08:36:48",
+    "lastVerifiedAt": "2026-12-21 16:37:01",
     "model": {
       "slug": "glm-5-3-flash",
       "name": "GLM-5.3-Flash",
@@ -253,7 +337,7 @@
     }
   },
   {
-    "id": 24,
+    "id": 22,
     "fingerprint": "9d020a9f934ba9b7774f84dbe6eb9cd2",
     "provider": {
       "slug": "baidu-ernie",
@@ -308,14 +392,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-20 07:46:21",
-    "updatedAt": "2026-12-20 07:46:21",
-    "lastVerifiedAt": "2026-12-20 07:46:21",
+    "createdAt": "2026-12-21 08:36:48",
+    "updatedAt": "2026-12-21 08:36:48",
+    "lastVerifiedAt": "2026-12-21 08:36:48",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 20,
+    "id": 18,
     "fingerprint": "427c780bfc70cb421f9f7beea02e74e0",
     "provider": {
       "slug": "vercel-ai-gateway",
@@ -368,14 +452,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-20 07:46:21",
-    "updatedAt": "2026-12-20 07:46:21",
-    "lastVerifiedAt": "2026-12-20 07:46:21",
+    "createdAt": "2026-12-21 08:36:48",
+    "updatedAt": "2026-12-21 08:36:48",
+    "lastVerifiedAt": "2026-12-21 08:36:48",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 11,
+    "id": 8,
     "fingerprint": "3d3f05c87c03e16403ed70f2ea901bc6",
     "provider": {
       "slug": "alibaba-qwen",
@@ -421,14 +505,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-20 07:46:21",
-    "updatedAt": "2026-12-20 07:46:21",
-    "lastVerifiedAt": "2026-12-20 07:46:21",
+    "createdAt": "2026-12-21 08:36:48",
+    "updatedAt": "2026-12-21 08:36:48",
+    "lastVerifiedAt": "2026-12-21 08:36:48",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 33,
+    "id": 31,
     "fingerprint": "adc447d13cc60a8462acbd6483474bd4",
     "provider": {
       "slug": "community",
@@ -447,7 +531,7 @@
       "useful": 0,
       "dead": 0
     },
-    "summary": "tianjiyao • 17 小时 36 分钟前 • 最后回复来自 tianjiyao 看了别人发了鱼缸，我也想发一个",
+    "summary": "tianjiyao • 59 分钟前 • 最后回复来自 tianjiyao 1 2 3 4 5 6 7 8 9 10 ... 2405",
     "category": "trial",
     "categoryLabel": "免费试用",
     "benefit": {
@@ -473,7 +557,7 @@
     "isRecurring": null,
     "claimUrl": "https://www.v2ex.com/t/1265678",
     "sourceUrl": "https://www.v2ex.com/go/share",
-    "sourceExcerpt": "做了个 2027 运势推演，给大家试用一下 [送 2027 积分]\n \n tianjiyao • 17 小时 36 分钟前 • 最后回复来自 tianjiyao\n8\n看了别人发了鱼缸，我也想发一个\n \n cczvip • 17 小时 3 分钟前 • 最后回复来自 cczvip\n6\n感慨一下，AI 真的为我打开了很多扇窗\n \n babeson • 1 天前 • 最后回复来自 razios",
+    "sourceExcerpt": "做了个 2027 运势推演，给大家试用一下 [送 2027 积分]\n \n tianjiyao • 59 分钟前 • 最后回复来自 tianjiyao\n14\n1 2 3 4 5 6 7 8 9 10 ... 2405\n❮\n❯",
     "confidence": 0.88,
     "reviewStatus": "auto_ok",
     "status": "active",
@@ -481,14 +565,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-20 07:46:21",
-    "updatedAt": "2026-12-20 07:46:21",
-    "lastVerifiedAt": "2026-12-20 07:46:21",
+    "createdAt": "2026-12-21 08:36:48",
+    "updatedAt": "2026-12-21 08:36:48",
+    "lastVerifiedAt": "2026-12-21 08:36:48",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 13,
+    "id": 11,
     "fingerprint": "d58ede079dda82a997d125a965420adb",
     "provider": {
       "slug": "alibaba-qwen",
@@ -541,14 +625,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-20 07:46:21",
-    "updatedAt": "2026-12-20 07:46:21",
-    "lastVerifiedAt": "2026-12-20 07:46:21",
+    "createdAt": "2026-12-21 08:36:48",
+    "updatedAt": "2026-12-21 08:36:48",
+    "lastVerifiedAt": "2026-12-21 08:36:48",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 12,
+    "id": 10,
     "fingerprint": "27e2f4f7f8b2754f34f6c73bd78d5176",
     "provider": {
       "slug": "alibaba-qwen",
@@ -594,14 +678,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-20 07:46:21",
-    "updatedAt": "2026-12-20 07:46:21",
-    "lastVerifiedAt": "2026-12-20 15:47:20",
+    "createdAt": "2026-12-21 08:36:48",
+    "updatedAt": "2026-12-21 08:36:48",
+    "lastVerifiedAt": "2026-12-21 08:36:48",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 6,
+    "id": 5,
     "fingerprint": "a0647d98fe6f4be7a86b0dd4cf60bba6",
     "provider": {
       "slug": "deepseek",
@@ -654,14 +738,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-20 07:46:21",
-    "updatedAt": "2026-12-20 07:46:21",
-    "lastVerifiedAt": "2026-12-20 07:46:21",
+    "createdAt": "2026-12-21 08:36:48",
+    "updatedAt": "2026-12-21 08:36:48",
+    "lastVerifiedAt": "2026-12-21 08:36:48",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 28,
+    "id": 26,
     "fingerprint": "81e1489a01cb9b1cd4e93df16dc89c7e",
     "provider": {
       "slug": "deepgram",
@@ -714,14 +798,14 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-20 07:46:21",
-    "updatedAt": "2026-12-20 07:46:21",
-    "lastVerifiedAt": "2026-12-20 07:46:21",
+    "createdAt": "2026-12-21 08:36:48",
+    "updatedAt": "2026-12-21 08:36:48",
+    "lastVerifiedAt": "2026-12-21 08:36:48",
     "model": null,
     "endpoint": null
   },
   {
-    "id": 21,
+    "id": 19,
     "fingerprint": "de9e5266ebe169d92b10c6a1f299d7d7",
     "provider": {
       "slug": "vercel-ai-gateway",
@@ -774,9 +858,9 @@
     "daysLeft": null,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-20 07:46:21",
-    "updatedAt": "2026-12-20 07:46:21",
-    "lastVerifiedAt": "2026-12-20 07:46:21",
+    "createdAt": "2026-12-21 08:36:48",
+    "updatedAt": "2026-12-21 08:36:48",
+    "lastVerifiedAt": "2026-12-21 08:36:48",
     "model": {
       "slug": "claude-sonnet-5",
       "name": "Claude Sonnet 5",
@@ -805,67 +889,7 @@
     }
   },
   {
-    "id": 9,
-    "fingerprint": "a27230c4dacd3dbd23a5a12f814834d0",
-    "provider": {
-      "slug": "deepseek",
-      "name": "DeepSeek",
-      "nameEn": "DeepSeek",
-      "country": "CN",
-      "website": "https://www.deepseek.com",
-      "color": "#4D6BFE",
-      "cnAccessible": true
-    },
-    "title": "DeepSeek 桌面版实测：免费送 6 元额度，能定时自动干活的 AI 助理来了",
-    "hook": null,
-    "howToClaim": null,
-    "caveat": null,
-    "feedback": {
-      "useful": 0,
-      "dead": 0
-    },
-    "summary": null,
-    "category": "free_credit",
-    "categoryLabel": "免费额度",
-    "benefit": {
-      "kind": "credit_cny",
-      "amount": 6,
-      "unit": "CNY",
-      "unitLabel": "元",
-      "text": "6 元",
-      "display": "¥6"
-    },
-    "audience": [
-      "all"
-    ],
-    "audienceLabels": [
-      "所有人"
-    ],
-    "audienceNote": null,
-    "region": "CN",
-    "requiresCard": false,
-    "requiresVerification": null,
-    "startDate": null,
-    "endDate": "2026-10-03",
-    "isRecurring": null,
-    "claimUrl": "https://zhuanlan.zhihu.com/p/2089677667037602128",
-    "sourceUrl": null,
-    "sourceExcerpt": null,
-    "confidence": 0.93,
-    "reviewStatus": "auto_ok",
-    "status": "ended",
-    "statusLabel": "已结束",
-    "daysLeft": -78,
-    "endingSoon": false,
-    "isNew": true,
-    "createdAt": "2026-12-20 07:46:21",
-    "updatedAt": "2026-12-20 07:46:21",
-    "lastVerifiedAt": "2026-12-20 07:46:21",
-    "model": null,
-    "endpoint": null
-  },
-  {
-    "id": 7,
+    "id": 6,
     "fingerprint": "e3bdf18dd47ebd24eb86996670e9cb13",
     "provider": {
       "slug": "deepseek",
@@ -915,96 +939,13 @@
     "reviewStatus": "auto_ok",
     "status": "ended",
     "statusLabel": "已结束",
-    "daysLeft": -53,
+    "daysLeft": -54,
     "endingSoon": false,
     "isNew": true,
-    "createdAt": "2026-12-20 07:46:21",
-    "updatedAt": "2026-12-20 07:46:21",
-    "lastVerifiedAt": "2026-12-20 07:46:21",
+    "createdAt": "2026-12-21 08:36:48",
+    "updatedAt": "2026-12-21 08:36:48",
+    "lastVerifiedAt": "2026-12-21 08:36:48",
     "model": null,
     "endpoint": null
-  },
-  {
-    "id": 3,
-    "fingerprint": "96ac4c2949e0a73dfb43ad7352d67489",
-    "provider": {
-      "slug": "zhipu",
-      "name": "智谱 AI",
-      "nameEn": "Zhipu AI",
-      "country": "CN",
-      "website": "https://www.z.ai",
-      "color": "#3B5BDB",
-      "cnAccessible": true
-    },
-    "title": "智谱 ZCode 周末免费领 1 亿 GLM-5.4 Tokens（12-11 至 12-14）",
-    "hook": null,
-    "howToClaim": null,
-    "caveat": null,
-    "feedback": {
-      "useful": 0,
-      "dead": 0
-    },
-    "summary": null,
-    "category": "free_credit",
-    "categoryLabel": "免费额度",
-    "benefit": {
-      "kind": "token",
-      "amount": 100000000,
-      "unit": "token",
-      "unitLabel": "tokens",
-      "text": "1 亿 GLM-5.4 Token",
-      "display": "1 亿 tokens"
-    },
-    "audience": [
-      "all"
-    ],
-    "audienceLabels": [
-      "所有人"
-    ],
-    "audienceNote": null,
-    "region": "CN",
-    "requiresCard": false,
-    "requiresVerification": null,
-    "startDate": "2026-12-11",
-    "endDate": "2026-12-14",
-    "isRecurring": null,
-    "claimUrl": "https://saibodan.com/deals/zcode-glm54-weekend-100m",
-    "sourceUrl": null,
-    "sourceExcerpt": null,
-    "confidence": 1,
-    "reviewStatus": "auto_ok",
-    "status": "ended",
-    "statusLabel": "已结束",
-    "daysLeft": -6,
-    "endingSoon": false,
-    "isNew": true,
-    "createdAt": "2026-12-20 07:46:21",
-    "updatedAt": "2026-12-20 07:46:21",
-    "lastVerifiedAt": "2026-12-20 07:46:21",
-    "model": {
-      "slug": "cogvideox-5",
-      "name": "CogVideoX 5",
-      "capability": "video-generation",
-      "capabilityLabel": "视频生成",
-      "capabilities": [
-        "video-generation"
-      ],
-      "contextWindow": null
-    },
-    "endpoint": {
-      "slug": "zhipu--cogvideox-5",
-      "quotaKind": "free_tier",
-      "quotaKindLabel": "免费档位",
-      "quotaRpm": null,
-      "quotaRpd": null,
-      "quotaText": "CogVideoX 开源模型可在智谱开放平台免费试用",
-      "apiBase": "https://open.bigmodel.cn/api/paas/v4",
-      "score": null,
-      "requiresCard": false,
-      "cnAccessible": true,
-      "openaiCompatible": true,
-      "claimUrl": "https://open.bigmodel.cn",
-      "docsUrl": "https://z.ai"
-    }
   }
 ]
