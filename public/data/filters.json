@@ -3,24 +3,24 @@
     {
       "value": "free_credit",
       "label": "免费额度",
-      "count": 9
+      "count": 11
     },
     {
       "value": "trial",
       "label": "免费试用",
-      "count": 4
+      "count": 3
     },
     {
       "value": "student",
       "label": "学生优惠",
-      "count": 1
+      "count": 2
     }
   ],
   "audiences": [
     {
       "value": "all",
       "label": "所有人",
-      "count": 8
+      "count": 9
     },
     {
       "value": "new_user",
@@ -30,6 +30,11 @@
     {
       "value": "student",
       "label": "学生",
+      "count": 2
+    },
+    {
+      "value": "teacher",
+      "label": "教师",
       "count": 1
     },
     {
@@ -47,41 +52,41 @@
     {
       "value": "active",
       "label": "进行中",
-      "count": 13
+      "count": 11
     },
     {
       "value": "ended",
       "label": "已结束",
-      "count": 1
+      "count": 5
     }
   ],
   "regions": [
     {
       "value": "CN",
       "label": "国内",
-      "count": 11
+      "count": 12
     },
     {
       "value": "GLOBAL",
       "label": "海外",
-      "count": 3
+      "count": 4
     }
   ],
   "providers": [
     {
       "value": "zhipu",
       "label": "智谱 AI",
-      "count": 4
+      "count": 5
+    },
+    {
+      "value": "deepseek",
+      "label": "DeepSeek",
+      "count": 3
     },
     {
       "value": "alibaba-qwen",
       "label": "阿里通义千问",
       "count": 3
-    },
-    {
-      "value": "deepseek",
-      "label": "DeepSeek",
-      "count": 2
     },
     {
       "value": "vercel-ai-gateway",
@@ -99,8 +104,8 @@
       "count": 1
     },
     {
-      "value": "community",
-      "label": "社区渠道",
+      "value": "together-ai",
+      "label": "Together AI",
       "count": 1
     }
   ],
@@ -118,7 +123,7 @@
     {
       "value": "video-generation",
       "label": "视频生成",
-      "count": 3
+      "count": 4
     }
   ],
   "sorts": [

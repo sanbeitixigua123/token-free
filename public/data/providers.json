@@ -10,8 +10,22 @@
     "color": "#3B5BDB",
     "cnAccessible": true,
     "tier": 1,
-    "activityCount": 4,
-    "activeCount": 4
+    "activityCount": 5,
+    "activeCount": 2
+  },
+  {
+    "slug": "deepseek",
+    "name": "DeepSeek",
+    "nameEn": "DeepSeek",
+    "country": "CN",
+    "website": "https://www.deepseek.com",
+    "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
+    "announcementUrl": "https://api-docs.deepseek.com/news",
+    "color": "#4D6BFE",
+    "cnAccessible": true,
+    "tier": 1,
+    "activityCount": 3,
+    "activeCount": 1
   },
   {
     "slug": "alibaba-qwen",
@@ -26,20 +40,6 @@
     "tier": 1,
     "activityCount": 3,
     "activeCount": 3
-  },
-  {
-    "slug": "deepseek",
-    "name": "DeepSeek",
-    "nameEn": "DeepSeek",
-    "country": "CN",
-    "website": "https://www.deepseek.com",
-    "pricingUrl": "https://api-docs.deepseek.com/quick_start/pricing",
-    "announcementUrl": "https://api-docs.deepseek.com/news",
-    "color": "#4D6BFE",
-    "cnAccessible": true,
-    "tier": 1,
-    "activityCount": 2,
-    "activeCount": 1
   },
   {
     "slug": "vercel-ai-gateway",
@@ -322,20 +322,6 @@
     "activeCount": 1
   },
   {
-    "slug": "community",
-    "name": "社区渠道",
-    "nameEn": "Community",
-    "country": "CN",
-    "website": "https://linux.do",
-    "pricingUrl": null,
-    "announcementUrl": null,
-    "color": "#8b5cf6",
-    "cnAccessible": true,
-    "tier": 2,
-    "activityCount": 1,
-    "activeCount": 1
-  },
-  {
     "slug": "amd-radeon-cloud",
     "name": "AMD Radeon Cloud",
     "nameEn": "AMD Radeon Cloud Token Factory",
@@ -546,6 +532,20 @@
     "activeCount": 1
   },
   {
+    "slug": "community",
+    "name": "社区渠道",
+    "nameEn": "Community",
+    "country": "CN",
+    "website": "https://linux.do",
+    "pricingUrl": null,
+    "announcementUrl": null,
+    "color": "#8b5cf6",
+    "cnAccessible": true,
+    "tier": 2,
+    "activityCount": 0,
+    "activeCount": 1
+  },
+  {
     "slug": "tencent-codebuddy",
     "name": "腾讯 CodeBuddy",
     "nameEn": "Tencent CodeBuddy",
@@ -613,6 +613,20 @@
     "cnAccessible": true,
     "tier": 2,
     "activityCount": 0,
+    "activeCount": 1
+  },
+  {
+    "slug": "together-ai",
+    "name": "Together AI",
+    "nameEn": "Together AI",
+    "country": "US",
+    "website": "https://www.together.ai",
+    "pricingUrl": "https://www.together.ai/pricing",
+    "announcementUrl": "https://www.together.ai/blog",
+    "color": "#0F6FFF",
+    "cnAccessible": false,
+    "tier": 3,
+    "activityCount": 1,
     "activeCount": 1
   },
   {
@@ -694,20 +708,6 @@
     "pricingUrl": "https://higgsfield.ai/pricing",
     "announcementUrl": null,
     "color": "#FF4D6D",
-    "cnAccessible": false,
-    "tier": 3,
-    "activityCount": 0,
-    "activeCount": 1
-  },
-  {
-    "slug": "together-ai",
-    "name": "Together AI",
-    "nameEn": "Together AI",
-    "country": "US",
-    "website": "https://www.together.ai",
-    "pricingUrl": "https://www.together.ai/pricing",
-    "announcementUrl": "https://www.together.ai/blog",
-    "color": "#0F6FFF",
     "cnAccessible": false,
     "tier": 3,
     "activityCount": 0,
