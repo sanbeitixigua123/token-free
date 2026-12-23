@@ -10,8 +10,22 @@
     "color": "#3B5BDB",
     "cnAccessible": true,
     "tier": 1,
-    "activityCount": 5,
-    "activeCount": 2
+    "activityCount": 4,
+    "activeCount": 3
+  },
+  {
+    "slug": "alibaba-qwen",
+    "name": "阿里通义千问",
+    "nameEn": "Alibaba Qwen",
+    "country": "CN",
+    "website": "https://tongyi.aliyun.com",
+    "pricingUrl": "https://help.aliyun.com/zh/model-studio/models",
+    "announcementUrl": null,
+    "color": "#615CED",
+    "cnAccessible": true,
+    "tier": 1,
+    "activityCount": 4,
+    "activeCount": 4
   },
   {
     "slug": "deepseek",
@@ -26,20 +40,6 @@
     "tier": 1,
     "activityCount": 3,
     "activeCount": 1
-  },
-  {
-    "slug": "alibaba-qwen",
-    "name": "阿里通义千问",
-    "nameEn": "Alibaba Qwen",
-    "country": "CN",
-    "website": "https://tongyi.aliyun.com",
-    "pricingUrl": "https://help.aliyun.com/zh/model-studio/models",
-    "announcementUrl": null,
-    "color": "#615CED",
-    "cnAccessible": true,
-    "tier": 1,
-    "activityCount": 3,
-    "activeCount": 3
   },
   {
     "slug": "vercel-ai-gateway",
