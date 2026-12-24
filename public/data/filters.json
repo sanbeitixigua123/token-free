@@ -113,17 +113,17 @@
     {
       "value": "text-generation",
       "label": "文本生成",
-      "count": 3
+      "count": 2
     },
     {
       "value": "code-generation",
       "label": "代码生成",
-      "count": 3
+      "count": 2
     },
     {
       "value": "video-generation",
       "label": "视频生成",
-      "count": 2
+      "count": 3
     }
   ],
   "sorts": [
