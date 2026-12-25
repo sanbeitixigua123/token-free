@@ -3,12 +3,12 @@
     {
       "value": "free_credit",
       "label": "免费额度",
-      "count": 11
+      "count": 9
     },
     {
       "value": "trial",
       "label": "免费试用",
-      "count": 3
+      "count": 4
     },
     {
       "value": "student",
@@ -25,7 +25,7 @@
     {
       "value": "new_user",
       "label": "新用户",
-      "count": 5
+      "count": 4
     },
     {
       "value": "student",
@@ -45,14 +45,14 @@
     {
       "value": "verified",
       "label": "需实名/绑卡",
-      "count": 3
+      "count": 2
     }
   ],
   "statuses": [
     {
       "value": "active",
       "label": "进行中",
-      "count": 13
+      "count": 12
     },
     {
       "value": "ended",
@@ -64,7 +64,7 @@
     {
       "value": "CN",
       "label": "国内",
-      "count": 12
+      "count": 11
     },
     {
       "value": "GLOBAL",
@@ -74,11 +74,6 @@
   ],
   "providers": [
     {
-      "value": "zhipu",
-      "label": "智谱 AI",
-      "count": 4
-    },
-    {
       "value": "alibaba-qwen",
       "label": "阿里通义千问",
       "count": 4
@@ -86,6 +81,11 @@
     {
       "value": "deepseek",
       "label": "DeepSeek",
+      "count": 3
+    },
+    {
+      "value": "zhipu",
+      "label": "智谱 AI",
       "count": 3
     },
     {
@@ -123,7 +123,7 @@
     {
       "value": "video-generation",
       "label": "视频生成",
-      "count": 3
+      "count": 1
     }
   ],
   "sorts": [

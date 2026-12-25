@@ -1,22 +1,22 @@
 {
-  "total": 16,
-  "active": 13,
+  "total": 15,
+  "active": 12,
   "upcoming": 0,
   "ended": 3,
   "endingSoon": 0,
-  "newToday": 16,
+  "newToday": 15,
   "providers": 7,
   "providersTracked": 52,
   "byStatus": {
-    "active": 13,
+    "active": 12,
     "upcoming": 0,
     "ended": 3
   },
   "providerCount": 7,
   "lastRun": {
-    "finished_at": "2026-12-24 08:30:44",
+    "finished_at": "2026-12-25 08:46:53",
     "status": "partial",
-    "items_new": 34,
+    "items_new": 33,
     "sources_ok": 104,
     "sources_total": 106
   }

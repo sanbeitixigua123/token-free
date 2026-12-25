@@ -1,19 +1,5 @@
 [
   {
-    "slug": "zhipu",
-    "name": "智谱 AI",
-    "nameEn": "Zhipu AI",
-    "country": "CN",
-    "website": "https://www.z.ai",
-    "pricingUrl": "https://open.bigmodel.cn/pricing",
-    "announcementUrl": "https://www.z.ai/blog",
-    "color": "#3B5BDB",
-    "cnAccessible": true,
-    "tier": 1,
-    "activityCount": 4,
-    "activeCount": 3
-  },
-  {
     "slug": "alibaba-qwen",
     "name": "阿里通义千问",
     "nameEn": "Alibaba Qwen",
@@ -40,6 +26,20 @@
     "tier": 1,
     "activityCount": 3,
     "activeCount": 1
+  },
+  {
+    "slug": "zhipu",
+    "name": "智谱 AI",
+    "nameEn": "Zhipu AI",
+    "country": "CN",
+    "website": "https://www.z.ai",
+    "pricingUrl": "https://open.bigmodel.cn/pricing",
+    "announcementUrl": "https://www.z.ai/blog",
+    "color": "#3B5BDB",
+    "cnAccessible": true,
+    "tier": 1,
+    "activityCount": 3,
+    "activeCount": 2
   },
   {
     "slug": "vercel-ai-gateway",

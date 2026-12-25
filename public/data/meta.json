@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24 16:31:28",
-  "generatedAtUtc": "2026-12-24T08:31:28.933Z",
+  "generatedAt": "2026-12-25 16:47:33",
+  "generatedAtUtc": "2026-12-25T08:47:33.370Z",
   "timezone": "Asia/Shanghai",
   "siteName": "Token Free",
   "schedule": "每日 10:00（北京时间）自动更新",
   "version": 1,
   "counts": {
-    "activities": 16,
+    "activities": 15,
     "providers": 52
   }
 }
