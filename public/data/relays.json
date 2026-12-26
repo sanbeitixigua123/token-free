@@ -1,16 +1,16 @@
 {
-  "generatedAt": "2026-12-26T06:08:55.704Z",
+  "generatedAt": "2026-12-26T13:23:40.522Z",
   "meta": {
-    "total": 156,
-    "online": 66,
-    "offline": 7,
+    "total": 157,
+    "online": 70,
+    "offline": 4,
     "recommended": 0,
     "sources": [
       {
         "repo": "panxunying/ai-coding-welfare",
         "ok": true,
-        "sites": 34,
-        "live": 21
+        "sites": 35,
+        "live": 22
       },
       {
         "repo": "wynx1123/ai-welfare-hub",
@@ -50,8 +50,8 @@
       ],
       "caveats": "⚠️ 仅限编程与调试 + 默认收集调用数据（2026-12-21 核对站点 /api/notice 原文）：「本站仅面向开发者提供编程与调试用途，严禁用于角色扮演、写小说等无效请求」「本站会收集所有…",
       "online": true,
-      "latencyMs": 7891,
-      "checkedAt": "2026-12-26T05:56:44.842Z",
+      "latencyMs": 998,
+      "checkedAt": "2026-12-26T13:11:50.390Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -403,8 +403,8 @@
       ],
       "caveats": "每日约 $300 的数字来自收录申请（Issue #174），未登录实测；公开教程只承诺签到额度随连签增加，具体额度和活动规则以签到页为准",
       "online": true,
-      "latencyMs": 7795,
-      "checkedAt": "2026-12-26T05:56:44.749Z",
+      "latencyMs": 878,
+      "checkedAt": "2026-12-26T13:11:50.281Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -640,8 +640,8 @@
       ],
       "caveats": "新人福利和签到门槛按 2026-11-09 的规则更新；模型和倍率来源于运营方提交的 Issue #46：https://github.com/panxunying/ai-coding-welfar…",
       "online": true,
-      "latencyMs": 6286,
-      "checkedAt": "2026-12-26T05:56:43.260Z",
+      "latencyMs": 3048,
+      "checkedAt": "2026-12-26T13:11:52.608Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -706,6 +706,45 @@
         "邮箱验证"
       ],
       "checkinEnabled": true
+    },
+    {
+      "id": "wuxiankeneng",
+      "name": "无限可能 API",
+      "subtitle": "Sub2API 平台 · 注册送 0.5 + 每日签到 0.5 站内刀，文本组默认 0.12 倍率，支持 GPT-6.3-Astra / Codex / DSH / AI 绘图",
+      "homeUrl": "https://api.wuxiankeneng.top",
+      "signupUrl": "https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB",
+      "docsUrl": "https://api.wuxiankeneng.top/first-request.html",
+      "recommended": false,
+      "bonus": "注册送 $0.5 · 每日签到 $0.5",
+      "tags": [
+        "Sub2API",
+        "每日签到",
+        "0.12 倍率",
+        "OpenAI Responses",
+        "Codex",
+        "GPT-6.3-Astra"
+      ],
+      "highlights": [
+        "注册即送 0.5 站内刀，每日签到再送 0.5 站内刀（首日合计 1 站内刀），无需充值即可体验",
+        "文本组默认倍率 0.12，人民币 1:1 充值到账，支持 95% 缓存命中优惠计费并在使用记录中展示缓存命中明细"
+      ],
+      "caveats": "仅支持 @qq.com 邮箱注册（需邮箱验证码），未开放第三方 OAuth 登录，且不支持密码找回（password_reset_enabled=false），请妥善保管账号密码",
+      "online": true,
+      "latencyMs": 860,
+      "checkedAt": "2026-12-26T13:11:50.243Z",
+      "models": null,
+      "modelsCount": 0,
+      "modelsNote": "模型列表需登录后查看",
+      "announcement": null,
+      "mirror": null,
+      "source": "panxunying/ai-coding-welfare",
+      "sources": [
+        "panxunying/ai-coding-welfare"
+      ],
+      "registerOpen": true,
+      "loginMethods": [
+        "账号密码"
+      ]
     },
     {
       "id": "xiaohuan",
@@ -795,8 +834,8 @@
       ],
       "caveats": null,
       "online": true,
-      "latencyMs": 8132,
-      "checkedAt": "2026-12-26T05:56:45.080Z",
+      "latencyMs": 1102,
+      "checkedAt": "2026-12-26T13:11:50.498Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -928,8 +967,8 @@
       ],
       "caveats": "官方定位是公益站，不承诺 SLA、不支持充值；上游波动时可能临时停用某些模型",
       "online": true,
-      "latencyMs": 254,
-      "checkedAt": "2026-12-26T05:56:48.623Z",
+      "latencyMs": 293,
+      "checkedAt": "2026-12-26T13:11:56.721Z",
       "models": [
         "claude-opus-4-8",
         "claude-opus-5",
@@ -976,8 +1015,8 @@
       ],
       "caveats": "整站挂着 JS 人机挑战，连 robots.txt 与注册页都返回挑战页，本页的自动探测读不到它的 /api/status——所以上面「实时数据」一栏除了接口延迟基本是空的，站名、面板版本、模型数都…",
       "online": true,
-      "latencyMs": 142,
-      "checkedAt": "2026-12-26T05:56:47.916Z",
+      "latencyMs": 201,
+      "checkedAt": "2026-12-26T13:11:57.132Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -1131,8 +1170,8 @@
       ],
       "caveats": "注册邀请码和推荐码是两回事：2026-12-07 与 2026-12-15 用站点的邀请码校验接口核对，推荐码 6M92RZJQCP93 不是有效的注册邀请码；没有注册邀请码就无法完成邮箱注册，请先…",
       "online": true,
-      "latencyMs": 7779,
-      "checkedAt": "2026-12-26T05:56:44.755Z",
+      "latencyMs": 851,
+      "checkedAt": "2026-12-26T13:11:50.544Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -1185,6 +1224,46 @@
       ]
     },
     {
+      "id": "claudeagent",
+      "name": "Claude Agent",
+      "subtitle": "限时福利组可体验 DeepSeek、GLM 和 MiniMax。另有 Claude 官转（可用 Fable 5.2、Opus 5.5、Sonnet 5.5），有用户反馈回答质量好。",
+      "homeUrl": "https://claudeagent.com.cn",
+      "signupUrl": "https://claudeagent.com.cn/sign-up?aff=MW5x",
+      "docsUrl": "https://claudeagent.com.cn/guides/models/",
+      "recommended": false,
+      "bonus": null,
+      "tags": [
+        "限时福利组",
+        "Claude 官转",
+        "Claude Code"
+      ],
+      "highlights": [
+        "在站方模型表中查看「福利组」，可以找到 DeepSeek、GLM 和 MiniMax 的 Flash 模型。",
+        "在「令牌」页选择「claude官转」即可按量调用 Claude。站方说明同一段对话会沿用同一个上游账号，以便复用提示缓存。"
+      ],
+      "caveats": null,
+      "online": true,
+      "latencyMs": 3130,
+      "checkedAt": "2026-12-26T13:11:52.540Z",
+      "models": null,
+      "modelsCount": 0,
+      "modelsNote": "模型列表需登录后查看",
+      "announcement": {
+        "date": "2026-11-18",
+        "text": "## 🛠️ 今晚 23:00 系统维护通知（约 15 分钟） 本站将于 **今晚 23:00 – 23:15（北京时间）** 进行约 **15 分钟**例行升级维护。 - **影响说明**：维护期间网站控制台与 API 连接将暂时中断，请提前保存当前会话进…"
+      },
+      "mirror": null,
+      "source": "panxunying/ai-coding-welfare",
+      "sources": [
+        "panxunying/ai-coding-welfare"
+      ],
+      "registerOpen": true,
+      "loginMethods": [
+        "账号密码"
+      ],
+      "checkinEnabled": false
+    },
+    {
       "id": "codex-relay",
       "name": "Codex Relay",
       "subtitle": "注册可获得 $10 API 额度",
@@ -1203,8 +1282,8 @@
       ],
       "caveats": null,
       "online": true,
-      "latencyMs": 6930,
-      "checkedAt": "2026-12-26T05:56:43.868Z",
+      "latencyMs": 2870,
+      "checkedAt": "2026-12-26T13:11:52.273Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -1333,8 +1412,8 @@
       ],
       "caveats": "站内的「刀」不是美元：面板公开的 price = 0.02 就是充值比例，1 元 = 50 站内刀（公告里说平时恢复 1:25），而本页其它站是 ¥7.3 ≈ $1。所以 300 站内刀对应的充值面…",
       "online": true,
-      "latencyMs": 10494,
-      "checkedAt": "2026-12-25T22:22:31.066Z",
+      "latencyMs": 855,
+      "checkedAt": "2026-12-26T13:11:50.308Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -1342,7 +1421,7 @@
         "date": "2026-12-22",
         "text": "🎉claude最新模型：claude-sonnet-5-6和claude-opus-5-6模型已上架站点，价格同对应 5.5 模型 📌 更新方式： 在终端输入 claude update，完成后重启终端即可生效。"
       },
-      "mirror": null,
+      "mirror": "https://api.docode.cc",
       "source": "panxunying/ai-coding-welfare",
       "sources": [
         "panxunying/ai-coding-welfare",
@@ -1493,8 +1572,8 @@
       ],
       "caveats": null,
       "online": true,
-      "latencyMs": 6806,
-      "checkedAt": "2026-12-26T05:56:43.759Z",
+      "latencyMs": 2520,
+      "checkedAt": "2026-12-26T13:11:52.108Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -1674,8 +1753,8 @@
       ],
       "caveats": "额度按群机器人的「积分」发放，积分与站内余额、美元的换算站方没有公开，本页按积分原样显示，不折算美元、也不并入跨站美元合计",
       "online": true,
-      "latencyMs": 7733,
-      "checkedAt": "2026-12-26T05:56:44.684Z",
+      "latencyMs": 1714,
+      "checkedAt": "2026-12-26T13:11:51.113Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -1879,6 +1958,41 @@
       "checkinEnabled": false
     },
     {
+      "id": "llmlux",
+      "name": "LLMlux",
+      "subtitle": "低价按量多模型中转站 · 在架 310 个模型（含绘图/视频/音乐），注册送 ¥0.5 + 每日签到 ¥0.1（累积不清零），原生 Anthropic + OpenAI 双协议",
+      "homeUrl": "https://llmlux.com",
+      "signupUrl": "https://llmlux.com/login?c=c_g7niflo2",
+      "docsUrl": "https://llmlux.com/docs",
+      "recommended": false,
+      "bonus": "注册送 ¥0.5 · 每日签到 ¥0.1",
+      "tags": [
+        "310 模型",
+        "低价按量",
+        "人民币计价",
+        "每日签到",
+        "Anthropic 兼容",
+        "OpenAI 兼容"
+      ],
+      "highlights": [
+        "在架 310 个模型且价格完全公开（https://llmlux.com/pricing 免登录可查）：除 Claude / GPT / Gemini / DeepSeek / GLM 外，还覆盖可灵（Kling）、Seedance、PixVerse、Suno、Seedream 等绘图、视频与音乐模型",
+        "注册即送 ¥0.5，每日签到再领 ¥0.1 且累积不清零（首日合计 ¥0.6；站内人民币 1:1 计价、不是美元，¥0.5 约合 0.07 美元，够生成约 2 张图或上百轮轻量模型对话）"
+      ],
+      "caveats": "额度口径为人民币（¥）而非美元：注册送 ¥0.5（约合 0.07 美元，够生成约 2 张图或上百轮轻量模型对话），每日签到 ¥0.1（累积不清零），首日合计 ¥0.6；本站定位是低价按量付费中转站而…",
+      "online": true,
+      "latencyMs": 1219,
+      "checkedAt": "2026-12-26T13:11:50.609Z",
+      "models": null,
+      "modelsCount": 0,
+      "modelsNote": "模型列表需登录后查看",
+      "announcement": null,
+      "mirror": null,
+      "source": "panxunying/ai-coding-welfare",
+      "sources": [
+        "panxunying/ai-coding-welfare"
+      ]
+    },
+    {
       "id": "long-ai",
       "name": "Long的AI",
       "subtitle": "New API 中转站 · 白嫖分组免额度调主流模型，支持邀请与公共池",
@@ -1977,8 +2091,8 @@
       ],
       "caveats": "额度是站内积分，站方没有公开积分与美元的换算，本页按积分原样显示，不折算美元、也不并入跨站的美元合计",
       "online": true,
-      "latencyMs": 199,
-      "checkedAt": "2026-12-26T05:56:47.459Z",
+      "latencyMs": 254,
+      "checkedAt": "2026-12-26T13:11:57.953Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -1988,6 +2102,41 @@
       "sources": [
         "panxunying/ai-coding-welfare",
         "wynx1123/ai-welfare-hub"
+      ]
+    },
+    {
+      "id": "mirasim",
+      "name": "Mirasim",
+      "subtitle": "邀请好友最高累计 300 额度（1 额度 = $1），按 GPT-6.2 限时 10 倍 token 约合 $3000 GPT 用量 · 新人从本页链接注册最多领 15 额度",
+      "homeUrl": "https://mirasim.ai",
+      "signupUrl": "https://mirasim.ai/r/a-yajgc4p8",
+      "docsUrl": "https://mirasim.ai/docs/zh/quickstart",
+      "recommended": false,
+      "bonus": "注册送 $5 · 邀请得 $10",
+      "tags": [
+        "邀请最高 300 额度",
+        "新人 15 额度",
+        "GPT-6.2 限时 10 倍 token",
+        "多智能体",
+        "Claude Code",
+        "Codex"
+      ],
+      "highlights": [
+        "邀请好友阶梯奖励最高累计 300 额度（1 额度 = $1）：成功邀请 1 / 3 / 5 / 10 / 20 / 50 人，累计分别到 5 / 15 / 25 / 50 / 110 / 300 额度，自动充入个人额度",
+        "额度通用所有模型：官网定价页标注 GPT-6.2 Astra / Sol 限时 10 倍 token（与 Cursor、OpenCode 同价位对比），按此折算 300 额度约合 $3000 的 GPT 用量；Claude Opus / Sonnet / Haiku 5.5 为 2 倍"
+      ],
+      "caveats": "300 额度是邀请人按成功邀请人数阶梯累计的上限，不是注册即送；从本页链接注册的新人最多拿 15 额度",
+      "online": true,
+      "latencyMs": 3083,
+      "checkedAt": "2026-12-26T13:11:52.483Z",
+      "models": null,
+      "modelsCount": 0,
+      "modelsNote": "模型列表需登录后查看",
+      "announcement": null,
+      "mirror": null,
+      "source": "panxunying/ai-coding-welfare",
+      "sources": [
+        "panxunying/ai-coding-welfare"
       ]
     },
     {
@@ -2132,8 +2281,8 @@
       ],
       "caveats": "邀请奖励规则以 OmniAI 控制台「邀请好友」页为准（2026-12-06 核对）：800 站内刀在首次有效调用（产生实际扣费）后发放，1000 站内刀要等累计有效消费满 500 站内刀；邀请或消…",
       "online": true,
-      "latencyMs": 7760,
-      "checkedAt": "2026-12-26T05:56:44.769Z",
+      "latencyMs": 896,
+      "checkedAt": "2026-12-26T13:11:50.406Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -2204,8 +2353,8 @@
       ],
       "caveats": "本站为商业付费网关（非纯公益站）：Free 体验额度仅限 Web / 客户端内使用，外部 API 调用需订阅 Go 套餐（首月 $8 起）或向独立 API 钱包按量充值",
       "online": true,
-      "latencyMs": 250,
-      "checkedAt": "2026-12-26T05:56:25.192Z",
+      "latencyMs": 304,
+      "checkedAt": "2026-12-26T13:11:49.688Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -2239,8 +2388,8 @@
       ],
       "caveats": "每日额度是每天补满的额度池，不是越签越多的签到：北京时间 0 点刷新，没用完的不累积；先扣每日额度，用完才扣福利码、邀请奖励这些永久额度",
       "online": true,
-      "latencyMs": 7765,
-      "checkedAt": "2026-12-26T05:56:44.744Z",
+      "latencyMs": 905,
+      "checkedAt": "2026-12-26T13:11:50.314Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -2278,8 +2427,8 @@
       ],
       "caveats": "⚠️ 商业数据授权合作（非公益站、严禁敏感代码）：官方明确声明「不要拿它做工作上的事，只准跑泄露了也无所谓的个人小项目」。脱敏后的编程对话将用于 AI 模型训练、评测及向第三方有偿许可，且数据存放于…",
       "online": true,
-      "latencyMs": 7866,
-      "checkedAt": "2026-12-26T05:56:44.829Z",
+      "latencyMs": 1030,
+      "checkedAt": "2026-12-26T13:11:50.432Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -2315,8 +2464,8 @@
       ],
       "caveats": "首日 $20 与每日签到按维护者提供的信息登记；签到金额未提供，未计入首日合计",
       "online": true,
-      "latencyMs": 6839,
-      "checkedAt": "2026-12-26T05:56:43.778Z",
+      "latencyMs": 2354,
+      "checkedAt": "2026-12-26T13:11:51.758Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -2350,8 +2499,8 @@
       ],
       "caveats": "新人福利、返利比例与协议支持来自运营方提交的 Issue #85：https://github.com/panxunying/ai-coding-welfare/issues/85；2026-12-…",
       "online": true,
-      "latencyMs": 7832,
-      "checkedAt": "2026-12-26T05:56:44.811Z",
+      "latencyMs": 796,
+      "checkedAt": "2026-12-26T13:11:50.275Z",
       "models": null,
       "modelsCount": 0,
       "modelsNote": "模型列表需登录后查看",
@@ -3256,45 +3405,6 @@
       ]
     },
     {
-      "id": "wuxiankeneng",
-      "name": "无限可能 API",
-      "subtitle": "Sub2API 平台 · 注册送 0.5 + 每日签到 0.5 站内刀，文本组默认 0.12 倍率，支持 GPT-6.3-Astra / Codex / DSH / AI 绘图",
-      "homeUrl": "https://api.wuxiankeneng.top",
-      "signupUrl": "https://api.wuxiankeneng.top/register?aff=DL3GJB6SVB",
-      "docsUrl": "https://api.wuxiankeneng.top/first-request.html",
-      "recommended": false,
-      "bonus": "注册送 $0.5 · 每日签到 $0.5",
-      "tags": [
-        "Sub2API",
-        "每日签到",
-        "0.12 倍率",
-        "OpenAI Responses",
-        "Codex",
-        "GPT-6.3-Astra"
-      ],
-      "highlights": [
-        "注册即送 0.5 站内刀，每日签到再送 0.5 站内刀（首日合计 1 站内刀），无需充值即可体验",
-        "文本组默认倍率 0.12，人民币 1:1 充值到账，支持 95% 缓存命中优惠计费并在使用记录中展示缓存命中明细"
-      ],
-      "caveats": "仅支持 @qq.com 邮箱注册（需邮箱验证码），未开放第三方 OAuth 登录，且不支持密码找回（password_reset_enabled=false），请妥善保管账号密码",
-      "online": false,
-      "latencyMs": 10496,
-      "checkedAt": "2026-12-26T05:57:00.923Z",
-      "models": null,
-      "modelsCount": 0,
-      "modelsNote": "模型列表需登录后查看",
-      "announcement": null,
-      "mirror": null,
-      "source": "panxunying/ai-coding-welfare",
-      "sources": [
-        "panxunying/ai-coding-welfare"
-      ],
-      "registerOpen": true,
-      "loginMethods": [
-        "账号密码"
-      ]
-    },
-    {
       "id": "xiaochen",
       "name": "小辰 AI 中转站",
       "subtitle": "运营方自投（2026-12-07，2026-12-15 核对官网、注册页与模型广场可访问）。OpenAI 兼容，Base URL `https://api.208314.xyz/v1`；当前公开型号为 `kimi-k3`、`glm-5.3` / `glm-5.2` / `glm-5.3-flash`、`deepsee…",
@@ -3844,46 +3954,6 @@
       "sources": [
         "1sh1ro/ai-api-zhongzhuan"
       ]
-    },
-    {
-      "id": "claudeagent",
-      "name": "Claude Agent",
-      "subtitle": "限时福利组可体验 DeepSeek、GLM 和 MiniMax。另有 Claude 官转（可用 Fable 5.2、Opus 5.5、Sonnet 5.5），有用户反馈回答质量好。",
-      "homeUrl": "https://claudeagent.com.cn",
-      "signupUrl": "https://claudeagent.com.cn/sign-up?aff=MW5x",
-      "docsUrl": "https://claudeagent.com.cn/guides/models/",
-      "recommended": false,
-      "bonus": null,
-      "tags": [
-        "限时福利组",
-        "Claude 官转",
-        "Claude Code"
-      ],
-      "highlights": [
-        "在站方模型表中查看「福利组」，可以找到 DeepSeek、GLM 和 MiniMax 的 Flash 模型。",
-        "在「令牌」页选择「claude官转」即可按量调用 Claude。站方说明同一段对话会沿用同一个上游账号，以便复用提示缓存。"
-      ],
-      "caveats": null,
-      "online": false,
-      "latencyMs": 10492,
-      "checkedAt": "2026-12-26T05:57:00.921Z",
-      "models": null,
-      "modelsCount": 0,
-      "modelsNote": "模型列表需登录后查看",
-      "announcement": {
-        "date": "2026-11-18",
-        "text": "## 🛠️ 今晚 23:00 系统维护通知（约 15 分钟） 本站将于 **今晚 23:00 – 23:15（北京时间）** 进行约 **15 分钟**例行升级维护。 - **影响说明**：维护期间网站控制台与 API 连接将暂时中断，请提前保存当前会话进…"
-      },
-      "mirror": null,
-      "source": "panxunying/ai-coding-welfare",
-      "sources": [
-        "panxunying/ai-coding-welfare"
-      ],
-      "registerOpen": true,
-      "loginMethods": [
-        "账号密码"
-      ],
-      "checkinEnabled": false
     },
     {
       "id": "codebyai",
@@ -4622,41 +4692,6 @@
       "source": "1sh1ro/ai-api-zhongzhuan",
       "sources": [
         "1sh1ro/ai-api-zhongzhuan"
-      ]
-    },
-    {
-      "id": "mirasim",
-      "name": "Mirasim",
-      "subtitle": "邀请好友最高累计 300 额度（1 额度 = $1），按 GPT-6.2 限时 10 倍 token 约合 $3000 GPT 用量 · 新人从本页链接注册最多领 15 额度",
-      "homeUrl": "https://mirasim.ai",
-      "signupUrl": "https://mirasim.ai/r/a-yajgc4p8",
-      "docsUrl": "https://mirasim.ai/docs/zh/quickstart",
-      "recommended": false,
-      "bonus": "注册送 $5 · 邀请得 $10",
-      "tags": [
-        "邀请最高 300 额度",
-        "新人 15 额度",
-        "GPT-6.2 限时 10 倍 token",
-        "多智能体",
-        "Claude Code",
-        "Codex"
-      ],
-      "highlights": [
-        "邀请好友阶梯奖励最高累计 300 额度（1 额度 = $1）：成功邀请 1 / 3 / 5 / 10 / 20 / 50 人，累计分别到 5 / 15 / 25 / 50 / 110 / 300 额度，自动充入个人额度",
-        "额度通用所有模型：官网定价页标注 GPT-6.2 Astra / Sol 限时 10 倍 token（与 Cursor、OpenCode 同价位对比），按此折算 300 额度约合 $3000 的 GPT 用量；Claude Opus / Sonnet / Haiku 5.5 为 2 倍"
-      ],
-      "caveats": "300 额度是邀请人按成功邀请人数阶梯累计的上限，不是注册即送；从本页链接注册的新人最多拿 15 额度",
-      "online": false,
-      "latencyMs": 10495,
-      "checkedAt": "2026-12-26T05:57:08.417Z",
-      "models": null,
-      "modelsCount": 0,
-      "modelsNote": "模型列表需登录后查看",
-      "announcement": null,
-      "mirror": null,
-      "source": "panxunying/ai-coding-welfare",
-      "sources": [
-        "panxunying/ai-coding-welfare"
       ]
     },
     {
