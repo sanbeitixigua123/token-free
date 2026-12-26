@@ -3,34 +3,34 @@
     {
       "value": "free_credit",
       "label": "免费额度",
-      "count": 9
+      "count": 3
     },
     {
       "value": "trial",
       "label": "免费试用",
-      "count": 4
+      "count": 1
     },
     {
       "value": "student",
       "label": "学生优惠",
-      "count": 2
+      "count": 1
     }
   ],
   "audiences": [
     {
       "value": "all",
       "label": "所有人",
-      "count": 8
+      "count": 2
     },
     {
       "value": "new_user",
       "label": "新用户",
-      "count": 4
+      "count": 1
     },
     {
       "value": "student",
       "label": "学生",
-      "count": 2
+      "count": 1
     },
     {
       "value": "teacher",
@@ -45,26 +45,21 @@
     {
       "value": "verified",
       "label": "需实名/绑卡",
-      "count": 2
+      "count": 1
     }
   ],
   "statuses": [
     {
       "value": "active",
       "label": "进行中",
-      "count": 12
-    },
-    {
-      "value": "ended",
-      "label": "已结束",
-      "count": 3
+      "count": 5
     }
   ],
   "regions": [
     {
       "value": "CN",
       "label": "国内",
-      "count": 11
+      "count": 1
     },
     {
       "value": "GLOBAL",
@@ -73,21 +68,6 @@
     }
   ],
   "providers": [
-    {
-      "value": "alibaba-qwen",
-      "label": "阿里通义千问",
-      "count": 4
-    },
-    {
-      "value": "deepseek",
-      "label": "DeepSeek",
-      "count": 3
-    },
-    {
-      "value": "zhipu",
-      "label": "智谱 AI",
-      "count": 3
-    },
     {
       "value": "vercel-ai-gateway",
       "label": "Vercel AI Gateway",
@@ -113,16 +93,11 @@
     {
       "value": "text-generation",
       "label": "文本生成",
-      "count": 2
+      "count": 1
     },
     {
       "value": "code-generation",
       "label": "代码生成",
-      "count": 2
-    },
-    {
-      "value": "video-generation",
-      "label": "视频生成",
       "count": 1
     }
   ],
