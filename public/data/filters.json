@@ -3,7 +3,7 @@
     {
       "value": "free_credit",
       "label": "免费额度",
-      "count": 10
+      "count": 11
     },
     {
       "value": "trial",
@@ -13,24 +13,24 @@
     {
       "value": "student",
       "label": "学生优惠",
-      "count": 2
+      "count": 1
     }
   ],
   "audiences": [
     {
       "value": "all",
       "label": "所有人",
-      "count": 7
+      "count": 8
     },
     {
       "value": "new_user",
       "label": "新用户",
-      "count": 5
+      "count": 4
     },
     {
       "value": "student",
       "label": "学生",
-      "count": 2
+      "count": 1
     },
     {
       "value": "teacher",
@@ -52,12 +52,12 @@
     {
       "value": "active",
       "label": "进行中",
-      "count": 13
+      "count": 12
     },
     {
       "value": "ended",
       "label": "已结束",
-      "count": 2
+      "count": 3
     }
   ],
   "regions": [
@@ -113,17 +113,17 @@
     {
       "value": "text-generation",
       "label": "文本生成",
-      "count": 2
+      "count": 1
     },
     {
       "value": "code-generation",
       "label": "代码生成",
-      "count": 2
+      "count": 1
     },
     {
       "value": "video-generation",
       "label": "视频生成",
-      "count": 2
+      "count": 3
     }
   ],
   "sorts": [
