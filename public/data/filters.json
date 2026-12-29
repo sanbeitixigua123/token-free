@@ -20,12 +20,12 @@
     {
       "value": "all",
       "label": "所有人",
-      "count": 8
+      "count": 7
     },
     {
       "value": "new_user",
       "label": "新用户",
-      "count": 4
+      "count": 5
     },
     {
       "value": "student",
@@ -123,7 +123,7 @@
     {
       "value": "video-generation",
       "label": "视频生成",
-      "count": 3
+      "count": 2
     }
   ],
   "sorts": [
