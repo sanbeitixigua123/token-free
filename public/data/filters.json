@@ -3,7 +3,7 @@
     {
       "value": "free_credit",
       "label": "免费额度",
-      "count": 11
+      "count": 10
     },
     {
       "value": "trial",
@@ -13,6 +13,11 @@
     {
       "value": "student",
       "label": "学生优惠",
+      "count": 2
+    },
+    {
+      "value": "discount",
+      "label": "折扣促销",
       "count": 1
     }
   ],
@@ -25,12 +30,12 @@
     {
       "value": "new_user",
       "label": "新用户",
-      "count": 5
+      "count": 6
     },
     {
       "value": "student",
       "label": "学生",
-      "count": 1
+      "count": 2
     },
     {
       "value": "teacher",
@@ -57,46 +62,41 @@
     {
       "value": "ended",
       "label": "已结束",
-      "count": 2
+      "count": 3
     }
   ],
   "regions": [
     {
       "value": "CN",
       "label": "国内",
-      "count": 11
+      "count": 13
     },
     {
       "value": "GLOBAL",
       "label": "海外",
-      "count": 4
+      "count": 3
     }
   ],
   "providers": [
+    {
+      "value": "deepseek",
+      "label": "DeepSeek",
+      "count": 4
+    },
+    {
+      "value": "zhipu",
+      "label": "智谱 AI",
+      "count": 4
+    },
     {
       "value": "alibaba-qwen",
       "label": "阿里通义千问",
       "count": 4
     },
     {
-      "value": "deepseek",
-      "label": "DeepSeek",
-      "count": 3
-    },
-    {
-      "value": "zhipu",
-      "label": "智谱 AI",
-      "count": 3
-    },
-    {
       "value": "vercel-ai-gateway",
       "label": "Vercel AI Gateway",
       "count": 2
-    },
-    {
-      "value": "deepgram",
-      "label": "Deepgram",
-      "count": 1
     },
     {
       "value": "baidu-ernie",
@@ -113,12 +113,12 @@
     {
       "value": "text-generation",
       "label": "文本生成",
-      "count": 1
+      "count": 2
     },
     {
       "value": "code-generation",
       "label": "代码生成",
-      "count": 1
+      "count": 2
     },
     {
       "value": "video-generation",
